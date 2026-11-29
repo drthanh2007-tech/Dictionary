@@ -1,0 +1,5646 @@
+[
+  {
+    "word": "adapt",
+    "ipaUk": "/əˈdæpt/",
+    "ipaUs": "/əˈdæpt/",
+    "cefr": "B1",
+    "topic": "Công việc",
+    "illustrationKey": "growth",
+    "wordFamily": [
+      "adaptation (n)",
+      "adaptable (adj)",
+      "adapter (n)"
+    ],
+    "synonyms": [
+      "adjust",
+      "modify",
+      "tailor",
+      "acclimate"
+    ],
+    "senses": [
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Thích nghi, thích ứng; điều chỉnh cho phù hợp; chuyển thể (sách sang phim)",
+        "englishGloss": "To adjust to new conditions; to modify for a new use; to turn a book into a film",
+        "nuanceNote": "Dễ nhầm với 'adopt' (nhận nuôi / áp dụng)",
+        "examples": [
+          {
+            "en": "The review schedule automatically adapts to how well you remember each word.",
+            "vi": "Lịch ôn tập tự động thích ứng theo mức độ bạn nhớ từng từ."
+          },
+          {
+            "en": "The novel was adapted into an award-winning film.",
+            "vi": "Cuốn tiểu thuyết đã được chuyển thể thành một bộ phim đoạt giải."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "adapt to (changes)",
+        "meaning": "Thích nghi với (sự thay đổi)",
+        "example": "Children often adapt to new environments quickly."
+      },
+      {
+        "phrase": "well-adapted",
+        "meaning": "Thích nghi rất tốt",
+        "example": "Cacti are well-adapted to dry desert climates."
+      }
+    ]
+  },
+  {
+    "word": "balance",
+    "ipaUk": "/ˈbæləns/",
+    "ipaUs": "/ˈbæləns/",
+    "cefr": "B1",
+    "topic": "Tài chính",
+    "illustrationKey": "balance",
+    "wordFamily": [
+      "balanced (adj)",
+      "imbalance (n)",
+      "counterbalance (v/n)"
+    ],
+    "synonyms": [
+      "equilibrium",
+      "stability",
+      "remainder",
+      "weigh"
+    ],
+    "senses": [
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Sự cân bằng, thăng bằng; số dư tài khoản",
+        "englishGloss": "An even distribution of weight or elements; the amount of money in an account",
+        "nuanceNote": "Nghĩa 'số dư tài khoản' rất hay dùng trong ngân hàng",
+        "examples": [
+          {
+            "en": "Finding a healthy balance between work and family takes intention.",
+            "vi": "Tìm kiếm sự cân bằng lành mạnh giữa công việc và gia đình đòi hỏi sự chủ động."
+          },
+          {
+            "en": "You can check your account balance anytime on your phone.",
+            "vi": "Bạn có thể kiểm tra số dư tài khoản bất cứ lúc nào trên điện thoại."
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Giữ thăng bằng; cân đối (ngân sách, thời gian)",
+        "englishGloss": "To keep steady; to give equal attention to competing demands",
+        "nuanceNote": "Cấu trúc: balance A with B",
+        "examples": [
+          {
+            "en": "She balances running a busy clinic with caring for her family.",
+            "vi": "Cô ấy cân đối giữa việc điều hành phòng khám bận rộn và chăm sóc gia đình."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "work-life balance",
+        "meaning": "Cân bằng công việc – cuộc sống",
+        "example": "Protecting weekends helps maintain work-life balance."
+      },
+      {
+        "phrase": "on balance",
+        "meaning": "Xét tổng thể, cân nhắc mọi mặt",
+        "example": "On balance, building an offline-first app is the smarter choice."
+      },
+      {
+        "phrase": "lose one's balance",
+        "meaning": "Mất thăng bằng",
+        "example": "He slipped on the wet stone and nearly lost his balance."
+      }
+    ]
+  },
+  {
+    "word": "bear",
+    "ipaUk": "/beə(r)/",
+    "ipaUs": "/ber/",
+    "cefr": "B1",
+    "topic": "Tự nhiên",
+    "illustrationKey": "nature",
+    "wordFamily": [
+      "bearable (adj)",
+      "unbearable (adj)",
+      "bearer (n)",
+      "bearing (n)"
+    ],
+    "synonyms": [
+      "endure",
+      "tolerate",
+      "carry",
+      "support"
+    ],
+    "senses": [
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Con gấu",
+        "englishGloss": "A large, heavy mammal with thick fur",
+        "nuanceNote": "Nghĩa danh từ quen thuộc",
+        "examples": [
+          {
+            "en": "Brown bears hibernate through the coldest part of winter.",
+            "vi": "Gấu nâu ngủ đông suốt thời gian lạnh nhất của mùa đông."
+          },
+          {
+            "en": "The child hugged her teddy bear tightly before sleeping.",
+            "vi": "Đứa trẻ ôm chặt chú gấu bông trước khi ngủ."
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Chịu đựng, gánh vác; mang (dấu vết, trách nhiệm, kết quả)",
+        "englishGloss": "To endure something difficult; to carry weight, responsibility, or marks",
+        "nuanceNote": "Quá khứ: bore, phân từ: borne; cực kỳ quan trọng ở trình độ B1–C1",
+        "examples": [
+          {
+            "en": "I can't bear the noise of construction outside my window.",
+            "vi": "Tôi không thể chịu nổi tiếng ồn công trường ngoài cửa sổ."
+          },
+          {
+            "en": "This bridge is strong enough to bear heavy trucks.",
+            "vi": "Cây cầu này đủ chắc để chịu được xe tải nặng."
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Đơm hoa kết trái; sinh ra",
+        "englishGloss": "To produce fruit or flowers; to give birth",
+        "nuanceNote": "Thường gặp trong thành ngữ 'bear fruit'",
+        "examples": [
+          {
+            "en": "The mango tree finally began to bear fruit after three years.",
+            "vi": "Cây xoài cuối cùng cũng bắt đầu ra quả sau ba năm."
+          },
+          {
+            "en": "Months of consistent practice will soon bear fruit.",
+            "vi": "Nhiều tháng luyện tập đều đặn sẽ sớm đơm hoa kết trái."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "bear in mind",
+        "meaning": "Ghi nhớ, lưu tâm đến điều gì",
+        "example": "Bear in mind that context changes a word's meaning."
+      },
+      {
+        "phrase": "bear fruit",
+        "meaning": "Đơm hoa kết trái, mang lại kết quả tốt",
+        "example": "Her patient efforts finally bore fruit."
+      },
+      {
+        "phrase": "bear responsibility",
+        "meaning": "Chịu trách nhiệm",
+        "example": "Each member bears responsibility for the project's quality."
+      },
+      {
+        "phrase": "bear with (someone)",
+        "meaning": "Kiên nhẫn chờ đợi ai đó",
+        "example": "Please bear with me while I check the details."
+      }
+    ]
+  },
+  {
+    "word": "break",
+    "ipaUk": "/breɪk/",
+    "ipaUs": "/breɪk/",
+    "cefr": "A1",
+    "topic": "Hành động",
+    "illustrationKey": "spark",
+    "wordFamily": [
+      "breakable (adj)",
+      "breakdown (n)",
+      "breakthrough (n)",
+      "outbreak (n)"
+    ],
+    "synonyms": [
+      "shatter",
+      "pause",
+      "violate",
+      "interrupt"
+    ],
+    "senses": [
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Làm vỡ, làm gãy, làm hỏng",
+        "englishGloss": "To separate into pieces suddenly or stop working",
+        "nuanceNote": "Nghĩa vật lý cơ bản",
+        "examples": [
+          {
+            "en": "Be careful not to break the glass bowl.",
+            "vi": "Cẩn thận kẻo làm vỡ chiếc bát thủy tinh."
+          },
+          {
+            "en": "My old phone screen broke when it fell on the tiles.",
+            "vi": "Màn hình điện thoại cũ của tôi bị vỡ khi rơi xuống nền gạch."
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Vi phạm (luật lệ, lời hứa); phá vỡ (kỷ lục, sự im lặng)",
+        "englishGloss": "To fail to obey a rule or to surpass a record",
+        "nuanceNote": "Nghĩa bóng cực kỳ phổ biến",
+        "examples": [
+          {
+            "en": "Nobody spoke until a child's laughter broke the silence.",
+            "vi": "Không ai nói gì cho đến khi tiếng cười của một đứa trẻ phá vỡ sự im lặng."
+          },
+          {
+            "en": "He never breaks a promise once he gives his word.",
+            "vi": "Anh ấy không bao giờ thất hứa một khi đã nói lời."
+          }
+        ]
+      },
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Giờ nghỉ giải lao; cơ hội bất ngờ",
+        "englishGloss": "A short pause from work or activity; a lucky opportunity",
+        "nuanceNote": "Dùng nhiều trong học tập và công việc",
+        "examples": [
+          {
+            "en": "Let's take a ten-minute break and stretch our legs.",
+            "vi": "Hãy nghỉ giải lao mười phút và duỗi chân một chút."
+          },
+          {
+            "en": "Getting that scholarship was her big break.",
+            "vi": "Nhận được học bổng đó là bước ngoặt lớn của cô ấy."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "break down",
+        "meaning": "Bị hỏng (xe/máy); chia nhỏ (vấn đề); suy sụp",
+        "example": "Break down complex ideas into simple steps."
+      },
+      {
+        "phrase": "break the ice",
+        "meaning": "Phá vỡ sự ngượng ngùng ban đầu",
+        "example": "He told a light joke to break the ice."
+      },
+      {
+        "phrase": "break a habit",
+        "meaning": "Từ bỏ một thói quen xấu",
+        "example": "It takes patience to break an old habit."
+      },
+      {
+        "phrase": "take a break",
+        "meaning": "Nghỉ giải lao",
+        "example": "You've been studying for two hours—take a break."
+      }
+    ]
+  },
+  {
+    "word": "bridge",
+    "ipaUk": "/brɪdʒ/",
+    "ipaUs": "/brɪdʒ/",
+    "cefr": "A2",
+    "topic": "Di chuyển",
+    "illustrationKey": "structure",
+    "wordFamily": [
+      "abridge (v)",
+      "footbridge (n)"
+    ],
+    "synonyms": [
+      "span",
+      "connect",
+      "link",
+      "overpass"
+    ],
+    "senses": [
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Cây cầu; sống mũi; cầu nối",
+        "englishGloss": "A structure carrying a road over water; the upper part of the nose; a connection",
+        "nuanceNote": "Nghĩa bóng 'cầu nối' rất giàu hình ảnh",
+        "examples": [
+          {
+            "en": "The Dragon Bridge in Da Nang lights up vividly every weekend.",
+            "vi": "Cầu Rồng ở Đà Nẵng lên đèn rực rỡ mỗi dịp cuối tuần."
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Thu hẹp khoảng cách, làm cầu nối",
+        "englishGloss": "To reduce or connect a gap between two things",
+        "nuanceNote": "Rất hay đi với 'bridge the gap'",
+        "examples": [
+          {
+            "en": "Contextual examples bridge the gap between knowing a word and using it.",
+            "vi": "Các ví dụ theo ngữ cảnh thu hẹp khoảng cách giữa việc biết từ và dùng được từ."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "bridge the gap",
+        "meaning": "Thu hẹp khoảng cách",
+        "example": "Good communication bridges the gap between generations."
+      },
+      {
+        "phrase": "burn one's bridges",
+        "meaning": "Đốt cầu (phá hủy đường lui / mối quan hệ)",
+        "example": "Leave every job professionally—never burn your bridges."
+      }
+    ]
+  },
+  {
+    "word": "capture",
+    "ipaUk": "/ˈkæptʃə(r)/",
+    "ipaUs": "/ˈkæptʃər/",
+    "cefr": "B1",
+    "topic": "Giao tiếp",
+    "illustrationKey": "art",
+    "wordFamily": [
+      "captive (n/adj)",
+      "captivate (v)",
+      "recapture (v)"
+    ],
+    "synonyms": [
+      "catch",
+      "record",
+      "seize",
+      "convey"
+    ],
+    "senses": [
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Ghi lại (khoảnh khắc, ảnh, ý tưởng); thu hút trọn vẹn; bắt giữ",
+        "englishGloss": "To record accurately in photo or words; to hold attention; to catch",
+        "nuanceNote": "Rất tinh tế khi nói về nhiếp ảnh và diễn đạt sắc thái",
+        "examples": [
+          {
+            "en": "That photograph captures the quiet beauty of early morning mist.",
+            "vi": "Bức ảnh đó ghi lại trọn vẹn vẻ đẹp tĩnh lặng của màn sương sớm."
+          },
+          {
+            "en": "A single literal translation rarely captures the full nuance of an idiom.",
+            "vi": "Một bản dịch sát nghĩa hiếm khi truyền tải hết sắc thái của một thành ngữ."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "capture one's imagination",
+        "meaning": "Cuốn hút trí tưởng tượng",
+        "example": "Space exploration has always captured human imagination."
+      },
+      {
+        "phrase": "capture the essence",
+        "meaning": "Nắm bắt được tinh túy / bản chất",
+        "example": "Her summary captured the essence of the whole book."
+      }
+    ]
+  },
+  {
+    "word": "charge",
+    "ipaUk": "/tʃɑːdʒ/",
+    "ipaUs": "/tʃɑːrdʒ/",
+    "cefr": "B1",
+    "topic": "Tài chính",
+    "illustrationKey": "finance",
+    "wordFamily": [
+      "charger (n)",
+      "recharge (v)",
+      "discharge (v/n)",
+      "overcharge (v)"
+    ],
+    "synonyms": [
+      "fee",
+      "bill",
+      "power",
+      "accuse",
+      "responsibility"
+    ],
+    "senses": [
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Tính phí, đòi tiền; sạc pin",
+        "englishGloss": "To ask for a sum of money; to supply electrical power to a battery",
+        "nuanceNote": "Hai nghĩa rất thông dụng trong đời sống hiện đại",
+        "examples": [
+          {
+            "en": "How much do they charge for express delivery?",
+            "vi": "Họ tính phí giao hàng nhanh bao nhiêu?"
+          },
+          {
+            "en": "Remember to charge your phone before the long flight.",
+            "vi": "Nhớ sạc pin điện thoại trước chuyến bay dài nhé."
+          }
+        ]
+      },
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Khoản phí; quyền phụ trách; lời buộc tội",
+        "englishGloss": "A price asked for goods or services; control or responsibility; a formal accusation",
+        "nuanceNote": "Chú ý cụm 'in charge of' và 'free of charge'",
+        "examples": [
+          {
+            "en": "Admission to the museum is completely free of charge on Sundays.",
+            "vi": "Vé vào bảo tàng hoàn toàn miễn phí vào các ngày Chủ nhật."
+          },
+          {
+            "en": "She is in charge of training new staff members.",
+            "vi": "Cô ấy phụ trách đào tạo các nhân viên mới."
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Lao tới tấn công; buộc tội chính thức",
+        "englishGloss": "To rush forward forcefully; to formally accuse someone of a crime",
+        "nuanceNote": "Thường gặp trong tin tức và truyện kể",
+        "examples": [
+          {
+            "en": "The bull lowered its head and charged across the field.",
+            "vi": "Con bò tót cúi đầu lao thẳng qua cánh đồng."
+          },
+          {
+            "en": "The suspect was charged with fraud.",
+            "vi": "Nghi phạm bị buộc tội gian lận."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "in charge of",
+        "meaning": "Phụ trách, chịu trách nhiệm về",
+        "example": "Who is in charge of organizing the schedule?"
+      },
+      {
+        "phrase": "free of charge",
+        "meaning": "Miễn phí hoàn toàn",
+        "example": "Water and tea are provided free of charge."
+      },
+      {
+        "phrase": "take charge",
+        "meaning": "Nắm quyền kiểm soát, chủ động dẫn dắt",
+        "example": "She stepped in and took charge of the situation."
+      },
+      {
+        "phrase": "service charge",
+        "meaning": "Phí dịch vụ",
+        "example": "Does the bill already include the service charge?"
+      }
+    ]
+  },
+  {
+    "word": "commit",
+    "ipaUk": "/kəˈmɪt/",
+    "ipaUs": "/kəˈmɪt/",
+    "cefr": "B1",
+    "topic": "Công việc",
+    "illustrationKey": "mind",
+    "wordFamily": [
+      "commitment (n)",
+      "committed (adj)",
+      "committee (n)"
+    ],
+    "synonyms": [
+      "dedicate",
+      "pledge",
+      "perpetrate",
+      "entrust"
+    ],
+    "senses": [
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Cam kết, toàn tâm theo đuổi; ghi nhớ kỹ vào đầu",
+        "englishGloss": "To promise sincerely to do something; to dedicate time or effort",
+        "nuanceNote": "Đi với 'to + V-ing / danh từ'",
+        "examples": [
+          {
+            "en": "Commit to reviewing ten cards every evening before bed.",
+            "vi": "Hãy cam kết ôn mười thẻ từ mỗi tối trước khi đi ngủ."
+          },
+          {
+            "en": "Visual stories help you commit new expressions to memory.",
+            "vi": "Những câu chuyện giàu hình ảnh giúp bạn khắc sâu cách diễn đạt mới vào trí nhớ."
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Phạm phải (tội lỗi, sai lầm)",
+        "englishGloss": "To carry out an illegal or wrong act",
+        "nuanceNote": "Dùng trong ngữ cảnh pháp lý hoặc sai lầm nghiêm trọng",
+        "examples": [
+          {
+            "en": "He admitted committing a careless error in the calculation.",
+            "vi": "Anh ấy thừa nhận đã mắc một sai sót bất cẩn trong phép tính."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "commit to memory",
+        "meaning": "Ghi nhớ kỹ vào trí óc",
+        "example": "Use spaced repetition to commit key phrases to memory."
+      },
+      {
+        "phrase": "commit to (doing something)",
+        "meaning": "Cam kết thực hiện điều gì",
+        "example": "She committed to walking thirty minutes every morning."
+      }
+    ]
+  },
+  {
+    "word": "context",
+    "ipaUk": "/ˈkɒntekst/",
+    "ipaUs": "/ˈkɑːntekst/",
+    "cefr": "B1",
+    "topic": "Học thuật",
+    "illustrationKey": "book",
+    "wordFamily": [
+      "contextual (adj)",
+      "contextualize (v)"
+    ],
+    "synonyms": [
+      "setting",
+      "background",
+      "circumstance",
+      "framework"
+    ],
+    "senses": [
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Ngữ cảnh (của từ/câu); bối cảnh (của sự việc)",
+        "englishGloss": "The surrounding words or situation that clarify the meaning of something",
+        "nuanceNote": "Chìa khóa quan trọng nhất để học từ đa nghĩa hiệu quả",
+        "examples": [
+          {
+            "en": "You can often guess an unfamiliar word from its context.",
+            "vi": "Bạn thường có thể đoán nghĩa một từ lạ dựa vào ngữ cảnh của nó."
+          },
+          {
+            "en": "Taken out of context, that remark sounded much harsher than intended.",
+            "vi": "Khi tách khỏi bối cảnh, nhận xét đó nghe gay gắt hơn nhiều so với ý định ban đầu."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "in context",
+        "meaning": "Trong ngữ cảnh thực tế",
+        "example": "Always learn new vocabulary in context."
+      },
+      {
+        "phrase": "out of context",
+        "meaning": "Tách khỏi ngữ cảnh (dễ gây hiểu lầm)",
+        "example": "His quote was taken completely out of context."
+      },
+      {
+        "phrase": "in the context of",
+        "meaning": "Trong bối cảnh của",
+        "example": "Evaluate the data in the context of seasonal changes."
+      }
+    ]
+  },
+  {
+    "word": "deliver",
+    "ipaUk": "/dɪˈlɪvə(r)/",
+    "ipaUs": "/dɪˈlɪvər/",
+    "cefr": "B1",
+    "topic": "Công việc",
+    "illustrationKey": "motion",
+    "wordFamily": [
+      "delivery (n)",
+      "deliverable (n)"
+    ],
+    "synonyms": [
+      "transport",
+      "present",
+      "fulfill",
+      "provide"
+    ],
+    "senses": [
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Giao hàng, chuyển phát; thực hiện đúng cam kết; phát biểu (bài diễn văn)",
+        "englishGloss": "To bring goods to a destination; to fulfill a promise; to give a speech",
+        "nuanceNote": "Cũng mang nghĩa 'đỡ đẻ' trong y khoa (deliver a baby)",
+        "examples": [
+          {
+            "en": "The courier delivered the parcel right before noon.",
+            "vi": "Người giao hàng đã chuyển bưu kiện đến ngay trước buổi trưa."
+          },
+          {
+            "en": "She delivered an inspiring speech at the graduation ceremony.",
+            "vi": "Cô ấy có bài phát biểu đầy cảm hứng tại lễ tốt nghiệp."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "deliver on a promise",
+        "meaning": "Thực hiện đúng lời hứa",
+        "example": "Great products deliver on every promise they make."
+      },
+      {
+        "phrase": "deliver a speech",
+        "meaning": "Trình bày một bài phát biểu",
+        "example": "He delivered a brief, memorable speech."
+      }
+    ]
+  },
+  {
+    "word": "draw",
+    "ipaUk": "/drɔː/",
+    "ipaUs": "/drɔː/",
+    "cefr": "A2",
+    "topic": "Giao tiếp",
+    "illustrationKey": "art",
+    "wordFamily": [
+      "drawing (n)",
+      "drawer (n)",
+      "withdraw (v)",
+      "drawback (n)"
+    ],
+    "synonyms": [
+      "sketch",
+      "attract",
+      "pull",
+      "tie"
+    ],
+    "senses": [
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Vẽ (bằng bút chì, bút mực)",
+        "englishGloss": "To make a picture using a pen, pencil, or digital stylus",
+        "nuanceNote": "Quá khứ: drew, phân từ: drawn",
+        "examples": [
+          {
+            "en": "He drew a quick map on a napkin to show us the way.",
+            "vi": "Anh ấy vẽ nhanh một bản đồ lên khăn giấy để chỉ đường cho chúng tôi."
+          },
+          {
+            "en": "Visual learners remember better when they draw small sketches.",
+            "vi": "Người học qua hình ảnh nhớ tốt hơn khi họ vẽ các phác thảo nhỏ."
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Thu hút (sự chú ý); rút ra (kết luận, tiền, rèm cửa)",
+        "englishGloss": "To attract attention; to pull or extract something",
+        "nuanceNote": "Rất hay dùng trong văn viết và giao tiếp trang trọng",
+        "examples": [
+          {
+            "en": "The street musician drew a large crowd in minutes.",
+            "vi": "Người nghệ sĩ đường phố thu hút một đám đông lớn chỉ trong vài phút."
+          },
+          {
+            "en": "Don't draw conclusions before hearing both sides of the story.",
+            "vi": "Đừng vội rút ra kết luận trước khi nghe cả hai phía của câu chuyện."
+          }
+        ]
+      },
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Trận hòa (thể thao); cuộc rút thăm; điểm thu hút",
+        "englishGloss": "A game ending with an equal score; a raffle; an attraction",
+        "nuanceNote": "Phổ biến trong bóng đá và sự kiện",
+        "examples": [
+          {
+            "en": "The match ended in a dramatic 2–2 draw.",
+            "vi": "Trận đấu kết thúc với tỷ số hòa 2–2 đầy kịch tính."
+          },
+          {
+            "en": "The annual lantern festival is the town's biggest draw.",
+            "vi": "Lễ hội đèn lồng hằng năm là điểm thu hút lớn nhất của thị trấn."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "draw attention to",
+        "meaning": "Thu hút sự chú ý vào",
+        "example": "The campaign draws attention to road safety."
+      },
+      {
+        "phrase": "draw a conclusion",
+        "meaning": "Rút ra kết luận",
+        "example": "We need more data before drawing a conclusion."
+      },
+      {
+        "phrase": "draw the line",
+        "meaning": "Đặt ra giới hạn",
+        "example": "I love helping friends, but I draw the line at lying."
+      },
+      {
+        "phrase": "draw back",
+        "meaning": "Lùi lại; rút lui",
+        "example": "She drew back the curtains to let the sunlight in."
+      }
+    ]
+  },
+  {
+    "word": "engage",
+    "ipaUk": "/ɪnˈɡeɪdʒ/",
+    "ipaUs": "/ɪnˈɡeɪdʒ/",
+    "cefr": "B2",
+    "topic": "Giao tiếp",
+    "illustrationKey": "heart",
+    "wordFamily": [
+      "engagement (n)",
+      "engaging (adj)",
+      "engaged (adj)"
+    ],
+    "synonyms": [
+      "involve",
+      "participate",
+      "captivate",
+      "occupy"
+    ],
+    "senses": [
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Thu hút sự chú ý; tham gia tích cực vào; đính hôn (be engaged)",
+        "englishGloss": "To hold someone's interest; to participate actively; to be formally promised in marriage",
+        "nuanceNote": "Đi với 'in' khi mang nghĩa 'tham gia vào'",
+        "examples": [
+          {
+            "en": "Interactive quizzes engage your brain far more than passive reading.",
+            "vi": "Bài trắc nghiệm tương tác kích hoạt não bộ mạnh hơn nhiều so với đọc thụ động."
+          },
+          {
+            "en": "They got engaged during their spring trip to Hue.",
+            "vi": "Họ đã đính hôn trong chuyến du lịch mùa xuân tại Huế."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "engage in",
+        "meaning": "Tham gia vào (hoạt động, cuộc trò chuyện)",
+        "example": "Students are encouraged to engage in open discussion."
+      },
+      {
+        "phrase": "engage with",
+        "meaning": "Tương tác, gắn kết với",
+        "example": "Engage with English daily through podcasts and articles."
+      }
+    ]
+  },
+  {
+    "word": "fair",
+    "ipaUk": "/feə(r)/",
+    "ipaUs": "/fer/",
+    "cefr": "A2",
+    "topic": "Đời sống",
+    "illustrationKey": "balance",
+    "wordFamily": [
+      "fairly (adv)",
+      "fairness (n)",
+      "unfair (adj)"
+    ],
+    "synonyms": [
+      "just",
+      "reasonable",
+      "pale",
+      "festival"
+    ],
+    "senses": [
+      {
+        "pos": "Tính từ",
+        "vietnameseMeaning": "Công bằng, hợp lý",
+        "englishGloss": "Treating people equally and reasonably without bias",
+        "nuanceNote": "Nghĩa phổ biến nhất",
+        "examples": [
+          {
+            "en": "That seems like a very fair price for handmade furniture.",
+            "vi": "Đó có vẻ là một mức giá rất hợp lý cho đồ nội thất thủ công."
+          },
+          {
+            "en": "To be fair, he did warn us about the delay earlier.",
+            "vi": "Công bằng mà nói, anh ấy đã báo trước cho chúng ta về sự chậm trễ."
+          }
+        ]
+      },
+      {
+        "pos": "Tính từ",
+        "vietnameseMeaning": "Khá tốt, tàm tạm; quang đãng (thời tiết); sáng màu (tóc, da)",
+        "englishGloss": "Moderately good; clear and dry weather; light-colored hair or skin",
+        "nuanceNote": "Ngữ cảnh quyết định hoàn toàn nghĩa của từ",
+        "examples": [
+          {
+            "en": "The forecast promises fair weather for the entire weekend.",
+            "vi": "Dự báo thời tiết hứa hẹn trời quang đãng suốt cả cuối tuần."
+          },
+          {
+            "en": "She has a fair grasp of spoken English.",
+            "vi": "Cô ấy nắm khá tốt tiếng Anh giao tiếp."
+          }
+        ]
+      },
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Hội chợ, triển lãm",
+        "englishGloss": "A public event with stalls, exhibitions, or entertainment",
+        "nuanceNote": "Ví dụ: book fair, job fair, trade fair",
+        "examples": [
+          {
+            "en": "Hundreds of publishers joined the autumn book fair.",
+            "vi": "Hàng trăm nhà xuất bản đã tham gia hội chợ sách mùa thu."
+          },
+          {
+            "en": "Students met potential employers at the career fair.",
+            "vi": "Sinh viên gặp gỡ các nhà tuyển dụng tiềm năng tại ngày hội việc làm."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "fair enough",
+        "meaning": "Hợp lý đấy, cũng phải thôi",
+        "example": "You're tired tonight? Fair enough, let's meet tomorrow."
+      },
+      {
+        "phrase": "to be fair",
+        "meaning": "Công bằng mà nói",
+        "example": "To be fair, the task was harder than anyone expected."
+      },
+      {
+        "phrase": "fair share",
+        "meaning": "Phần đóng góp hoặc phần hưởng xứng đáng",
+        "example": "Everyone did their fair share of the work."
+      },
+      {
+        "phrase": "play fair",
+        "meaning": "Chơi đẹp, cư xử công bằng",
+        "example": "We expect every competitor to play fair."
+      }
+    ]
+  },
+  {
+    "word": "figure",
+    "ipaUk": "/ˈfɪɡə(r)/",
+    "ipaUs": "/ˈfɪɡjər/",
+    "cefr": "B1",
+    "topic": "Tài chính",
+    "illustrationKey": "finance",
+    "wordFamily": [
+      "figurative (adj)",
+      "configure (v)",
+      "disfigure (v)"
+    ],
+    "synonyms": [
+      "number",
+      "shape",
+      "person",
+      "calculate"
+    ],
+    "senses": [
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Con số, số liệu; nhân vật nổi tiếng; vóc dáng; hình minh họa (trong sách)",
+        "englishGloss": "A numerical statistic; a notable person; body shape; a diagram",
+        "nuanceNote": "Một trong những từ đa nghĩa quan trọng nhất ở trình độ B1–B2",
+        "examples": [
+          {
+            "en": "The latest figures show a steady rise in literacy rates.",
+            "vi": "Các số liệu mới nhất cho thấy tỷ lệ biết chữ tăng ổn định."
+          },
+          {
+            "en": "Refer to Figure 2 for the complete memory curve.",
+            "vi": "Hãy xem Hình 2 để thấy đường cong trí nhớ đầy đủ."
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Cho rằng, nghĩ rằng; tính toán, tìm ra (figure out)",
+        "englishGloss": "To think or expect; to solve or understand",
+        "nuanceNote": "Cụm 'figure out' dùng cực kỳ phổ biến trong tiếng Anh hàng ngày",
+        "examples": [
+          {
+            "en": "It took me a while to figure out how the new feature worked.",
+            "vi": "Tôi mất một lúc để tìm ra cách tính năng mới hoạt động."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "figure out",
+        "meaning": "Tìm ra lời giải, hiểu ra",
+        "example": "Let's figure out the simplest way to organize your deck."
+      },
+      {
+        "phrase": "a public figure",
+        "meaning": "Người của công chúng",
+        "example": "As a public figure, he speaks carefully in interviews."
+      },
+      {
+        "phrase": "ballpark figure",
+        "meaning": "Con số ước lượng sơ bộ",
+        "example": "Can you give me a ballpark figure for the cost?"
+      }
+    ]
+  },
+  {
+    "word": "fine",
+    "ipaUk": "/faɪn/",
+    "ipaUs": "/faɪn/",
+    "cefr": "A1",
+    "topic": "Đời sống",
+    "illustrationKey": "spark",
+    "wordFamily": [
+      "finely (adv)",
+      "refine (v)",
+      "finesse (n)"
+    ],
+    "synonyms": [
+      "excellent",
+      "delicate",
+      "penalty",
+      "satisfactory"
+    ],
+    "senses": [
+      {
+        "pos": "Tính từ",
+        "vietnameseMeaning": "Ổn, tốt đẹp; chất lượng cao",
+        "englishGloss": "Acceptable, healthy, or of high quality",
+        "nuanceNote": "Dùng nhiều trong giao tiếp hằng ngày",
+        "examples": [
+          {
+            "en": "Don't worry about the rain—I'll be fine with an umbrella.",
+            "vi": "Đừng lo về cơn mưa—tôi sẽ ổn với chiếc ô thôi."
+          },
+          {
+            "en": "The museum displays fine examples of ancient pottery.",
+            "vi": "Bảo tàng trưng bày những mẫu gốm cổ tinh xảo."
+          }
+        ]
+      },
+      {
+        "pos": "Tính từ",
+        "vietnameseMeaning": "Mịn, mảnh, nhỏ li ti; tinh tế",
+        "englishGloss": "Made of very small particles; thin or subtle",
+        "nuanceNote": "Ví dụ: fine sand, fine print, fine distinction",
+        "examples": [
+          {
+            "en": "Chop the garlic into fine pieces before frying.",
+            "vi": "Băm nhỏ tỏi thành từng mảnh mịn trước khi phi."
+          },
+          {
+            "en": "There is a fine line between confidence and arrogance.",
+            "vi": "Có một ranh giới mong manh giữa tự tin và kiêu ngạo."
+          }
+        ]
+      },
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Tiền phạt",
+        "englishGloss": "A sum of money paid as a punishment for breaking a rule",
+        "nuanceNote": "Cũng dùng làm động từ: 'fine someone' (phạt tiền ai)",
+        "examples": [
+          {
+            "en": "He had to pay a heavy fine for parking in a restricted zone.",
+            "vi": "Anh ấy phải nộp khoản tiền phạt nặng vì đỗ xe ở khu vực cấm."
+          },
+          {
+            "en": "The library charges a small fine for overdue books.",
+            "vi": "Thư viện thu một khoản phạt nhỏ đối với sách trả trễ."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "fine print",
+        "meaning": "Điều khoản chữ nhỏ (trong hợp đồng)",
+        "example": "Always read the fine print before signing."
+      },
+      {
+        "phrase": "a fine line",
+        "meaning": "Ranh giới mong manh",
+        "example": "There's a fine line between being careful and being anxious."
+      },
+      {
+        "phrase": "fine-tune",
+        "meaning": "Tinh chỉnh cho hoàn thiện hơn",
+        "example": "We need to fine-tune the pronunciation guide."
+      },
+      {
+        "phrase": "pay a fine",
+        "meaning": "Đóng tiền phạt",
+        "example": "Drivers who run a red light must pay a fine."
+      }
+    ]
+  },
+  {
+    "word": "ground",
+    "ipaUk": "/ɡraʊnd/",
+    "ipaUs": "/ɡraʊnd/",
+    "cefr": "A2",
+    "topic": "Tự nhiên",
+    "illustrationKey": "nature",
+    "wordFamily": [
+      "background (n)",
+      "playground (n)",
+      "underground (adj/n)",
+      "grounded (adj)"
+    ],
+    "synonyms": [
+      "earth",
+      "basis",
+      "reason",
+      "foundation"
+    ],
+    "senses": [
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Mặt đất; nền tảng, cơ sở lý do (số nhiều: grounds); khuôn viên",
+        "englishGloss": "The solid surface of the earth; valid reasons or basis; surrounding land",
+        "nuanceNote": "Cũng là quá khứ của 'grind' (xay): ground coffee (cà phê xay)",
+        "examples": [
+          {
+            "en": "Freshly ground coffee filled the kitchen with a rich aroma.",
+            "vi": "Cà phê mới xay tỏa hương thơm nồng khắp căn bếp."
+          },
+          {
+            "en": "Both sides finally found common ground during the discussion.",
+            "vi": "Cả hai bên cuối cùng cũng tìm được tiếng nói chung trong buổi thảo luận."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "common ground",
+        "meaning": "Điểm chung, tiếng nói chung",
+        "example": "Good negotiators look for common ground first."
+      },
+      {
+        "phrase": "break new ground",
+        "meaning": "Mở đường, tiên phong tạo đột phá",
+        "example": "The research broke new ground in memory science."
+      },
+      {
+        "phrase": "from the ground up",
+        "meaning": "Từ con số không, xây dựng từ đầu",
+        "example": "The app was built from the ground up for offline use."
+      }
+    ]
+  },
+  {
+    "word": "handle",
+    "ipaUk": "/ˈhændl/",
+    "ipaUs": "/ˈhændl/",
+    "cefr": "B1",
+    "topic": "Công việc",
+    "illustrationKey": "structure",
+    "wordFamily": [
+      "handling (n)",
+      "mishandle (v)"
+    ],
+    "synonyms": [
+      "manage",
+      "cope with",
+      "grip",
+      "knob"
+    ],
+    "senses": [
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Tay cầm, tay nắm cửa, quai",
+        "englishGloss": "The part of an object designed to be held by hand",
+        "nuanceNote": "Nghĩa vật lý cơ bản",
+        "examples": [
+          {
+            "en": "Be careful—the pot handle gets hot quickly.",
+            "vi": "Cẩn thận nhé—quai nồi nóng lên rất nhanh."
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Xử lý, giải quyết (tình huống, công việc); cầm nắm cẩn thận",
+        "englishGloss": "To deal with a difficult situation or task; to touch or carry",
+        "nuanceNote": "Rất hay dùng trong công việc và cuộc sống",
+        "examples": [
+          {
+            "en": "She handles high-pressure situations with remarkable calm.",
+            "vi": "Cô ấy xử lý những tình huống áp lực cao với sự bình tĩnh đáng nể."
+          },
+          {
+            "en": "SQLite can easily handle hundreds of thousands of dictionary entries.",
+            "vi": "SQLite có thể dễ dàng xử lý hàng trăm nghìn mục từ điển."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "get a handle on",
+        "meaning": "Nắm bắt, kiểm soát được vấn đề",
+        "example": "Reviewing in small batches helps you get a handle on phrasal verbs."
+      },
+      {
+        "phrase": "handle with care",
+        "meaning": "Cẩn thận nhẹ tay (hàng dễ vỡ)",
+        "example": "The parcel was clearly labeled 'Handle with care'."
+      }
+    ]
+  },
+  {
+    "word": "head",
+    "ipaUk": "/hed/",
+    "ipaUs": "/hed/",
+    "cefr": "A1",
+    "topic": "Con người",
+    "illustrationKey": "mind",
+    "wordFamily": [
+      "heading (n)",
+      "headline (n)",
+      "headquarters (n)",
+      "ahead (adv)"
+    ],
+    "synonyms": [
+      "leader",
+      "mind",
+      "proceed",
+      "director"
+    ],
+    "senses": [
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Cái đầu; trí óc, sự tỉnh táo",
+        "englishGloss": "The top part of the body; the mind or mental ability",
+        "nuanceNote": "Nghĩa đen và nghĩa bóng về tư duy",
+        "examples": [
+          {
+            "en": "She nodded her head in agreement.",
+            "vi": "Cô ấy gật đầu đồng ý."
+          },
+          {
+            "en": "Keep a cool head when unexpected problems happen.",
+            "vi": "Hãy giữ cái đầu lạnh khi những vấn đề bất ngờ xảy ra."
+          }
+        ]
+      },
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Người đứng đầu, trưởng bộ phận",
+        "englishGloss": "The person in charge of a group, school, or department",
+        "nuanceNote": "Ví dụ: head of department, head chef",
+        "examples": [
+          {
+            "en": "He was appointed head of the cardiology department.",
+            "vi": "Ông ấy được bổ nhiệm làm trưởng khoa tim mạch."
+          },
+          {
+            "en": "The head teacher welcomed all parents to the meeting.",
+            "vi": "Hiệu trưởng chào đón tất cả phụ huynh đến dự buổi họp."
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Đi về hướng, tiến về phía; đứng đầu dẫn dắt",
+        "englishGloss": "To move in a specified direction; to lead an organization",
+        "nuanceNote": "Rất tự nhiên trong tiếng Anh giao tiếp",
+        "examples": [
+          {
+            "en": "It's getting late—we should head home now.",
+            "vi": "Trời muộn rồi—chúng ta nên về nhà thôi."
+          },
+          {
+            "en": "Which way are you heading after lunch?",
+            "vi": "Bạn định đi hướng nào sau bữa trưa?"
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "keep a cool head",
+        "meaning": "Giữ bình tĩnh",
+        "example": "In an emergency, keeping a cool head saves lives."
+      },
+      {
+        "phrase": "head over heels",
+        "meaning": "Say đắm hoàn toàn",
+        "example": "They fell head over heels in love."
+      },
+      {
+        "phrase": "off the top of one's head",
+        "meaning": "Nghĩ ngay ra mà không cần tra cứu",
+        "example": "I can't recall the exact date off the top of my head."
+      },
+      {
+        "phrase": "head for",
+        "meaning": "Hướng tới, đi thẳng đến",
+        "example": "The train is heading for the coastal city."
+      }
+    ]
+  },
+  {
+    "word": "hold",
+    "ipaUk": "/həʊld/",
+    "ipaUs": "/hoʊld/",
+    "cefr": "A2",
+    "topic": "Hành động",
+    "illustrationKey": "structure",
+    "wordFamily": [
+      "holder (n)",
+      "holding (n)",
+      "withhold (v)",
+      "household (n)"
+    ],
+    "synonyms": [
+      "grasp",
+      "contain",
+      "host",
+      "maintain"
+    ],
+    "senses": [
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Cầm, nắm, giữ; ôm",
+        "englishGloss": "To carry or grasp something with your hands or arms",
+        "nuanceNote": "Quá khứ: held",
+        "examples": [
+          {
+            "en": "Could you hold my umbrella while I tie my shoes?",
+            "vi": "Bạn cầm giúp tôi chiếc ô trong lúc tôi buộc dây giày được không?"
+          },
+          {
+            "en": "Hold the handrail when walking down wet stairs.",
+            "vi": "Hãy nắm tay vịn khi đi xuống cầu thang ướt."
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Tổ chức (sự kiện, cuộc họp); chứa đựng được",
+        "englishGloss": "To organize an event; to have enough space for",
+        "nuanceNote": "Rất hay dùng trong tin tức và công việc",
+        "examples": [
+          {
+            "en": "The conference will be held in Da Nang next month.",
+            "vi": "Hội nghị sẽ được tổ chức tại Đà Nẵng vào tháng tới."
+          },
+          {
+            "en": "This auditorium can hold up to five hundred people.",
+            "vi": "Hội trường này có thể chứa tới năm trăm người."
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Giữ vững (quan điểm, vị trí); giữ máy (điện thoại)",
+        "englishGloss": "To maintain a belief or position; to wait on a phone call",
+        "nuanceNote": "Cụm 'hold on' dùng rất nhiều khi nói chuyện",
+        "examples": [
+          {
+            "en": "Please hold the line while I transfer your call.",
+            "vi": "Vui lòng giữ máy trong lúc tôi chuyển cuộc gọi của bạn."
+          },
+          {
+            "en": "She holds strong views on lifelong learning.",
+            "vi": "Cô ấy có quan điểm rất vững chắc về việc học tập suốt đời."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "hold on",
+        "meaning": "Chờ một chút; bám chặt lấy",
+        "example": "Hold on, let me double-check that word."
+      },
+      {
+        "phrase": "hold back",
+        "meaning": "Kìm nén; ngăn cản",
+        "example": "Don't let fear of mistakes hold you back from speaking."
+      },
+      {
+        "phrase": "get hold of",
+        "meaning": "Liên lạc được với; có được thứ gì",
+        "example": "I've been trying to get hold of him all afternoon."
+      },
+      {
+        "phrase": "on hold",
+        "meaning": "Tạm hoãn, đang chờ",
+        "example": "Our travel plans are on hold until the weather clears."
+      }
+    ]
+  },
+  {
+    "word": "insight",
+    "ipaUk": "/ˈɪnsaɪt/",
+    "ipaUs": "/ˈɪnsaɪt/",
+    "cefr": "B2",
+    "topic": "Học thuật",
+    "illustrationKey": "light",
+    "wordFamily": [
+      "insightful (adj)"
+    ],
+    "synonyms": [
+      "understanding",
+      "perception",
+      "clarity",
+      "intuition"
+    ],
+    "senses": [
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Sự thấu hiểu sâu sắc, góc nhìn tinh tường",
+        "englishGloss": "A clear, deep understanding of a complex person, situation, or topic",
+        "nuanceNote": "Đi với giới từ 'into': insight into something",
+        "examples": [
+          {
+            "en": "Reading idioms gives you wonderful insight into a country's culture.",
+            "vi": "Đọc thành ngữ mang lại cho bạn sự thấu hiểu tuyệt vời về văn hóa một đất nước."
+          },
+          {
+            "en": "Her insightful comments clarified the entire discussion.",
+            "vi": "Những nhận xét sâu sắc của cô ấy đã làm sáng tỏ toàn bộ cuộc thảo luận."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "gain insight into",
+        "meaning": "Có được sự thấu hiểu sâu sắc về",
+        "example": "Listening to native speakers helps you gain insight into natural rhythm."
+      },
+      {
+        "phrase": "valuable insight",
+        "meaning": "Góc nhìn quý giá",
+        "example": "Thank you for sharing such valuable insights."
+      }
+    ]
+  },
+  {
+    "word": "issue",
+    "ipaUk": "/ˈɪʃuː/",
+    "ipaUs": "/ˈɪʃuː/",
+    "cefr": "B1",
+    "topic": "Xã hội",
+    "illustrationKey": "book",
+    "wordFamily": [
+      "reissue (v/n)"
+    ],
+    "synonyms": [
+      "matter",
+      "problem",
+      "edition",
+      "distribute"
+    ],
+    "senses": [
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Vấn đề cần bàn luận/giải quyết; số báo/tạp chí phát hành",
+        "englishGloss": "An important topic or problem; a single edition of a newspaper or magazine",
+        "nuanceNote": "Lịch sự và chuyên nghiệp hơn 'problem'",
+        "examples": [
+          {
+            "en": "We resolved the audio playback issue on older Android phones.",
+            "vi": "Chúng tôi đã xử lý xong vấn đề phát âm thanh trên các máy Android đời cũ."
+          },
+          {
+            "en": "Have you read the latest issue of the science magazine?",
+            "vi": "Bạn đã đọc số mới nhất của tạp chí khoa học chưa?"
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Ban hành, cấp phát (giấy tờ, cảnh báo, hướng dẫn)",
+        "englishGloss": "To officially supply, publish, or announce something",
+        "nuanceNote": "Ví dụ: issue a passport, issue a warning",
+        "examples": [
+          {
+            "en": "Meteorologists issued a heavy rain advisory for coastal provinces.",
+            "vi": "Cơ quan khí tượng đã ban hành cảnh báo mưa lớn cho các tỉnh ven biển."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "address an issue",
+        "meaning": "Giải quyết một vấn đề",
+        "example": "Let's address the root cause of the issue."
+      },
+      {
+        "phrase": "at issue",
+        "meaning": "Đang được tranh luận / là điểm mấu chốt",
+        "example": "The key question at issue is long-term usability."
+      },
+      {
+        "phrase": "take issue with",
+        "meaning": "Không đồng tình với",
+        "example": "I respectfully take issue with that conclusion."
+      }
+    ]
+  },
+  {
+    "word": "keep",
+    "ipaUk": "/kiːp/",
+    "ipaUs": "/kiːp/",
+    "cefr": "A1",
+    "topic": "Hành động",
+    "illustrationKey": "memory",
+    "wordFamily": [
+      "keeper (n)",
+      "keeping (n)",
+      "upkeep (n)"
+    ],
+    "synonyms": [
+      "retain",
+      "continue",
+      "preserve",
+      "store"
+    ],
+    "senses": [
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Giữ lại, cất giữ; bảo quản",
+        "englishGloss": "To continue to have or store something in a specific place",
+        "nuanceNote": "Quá khứ: kept",
+        "examples": [
+          {
+            "en": "Keep all your looked-up words in a personal review deck.",
+            "vi": "Hãy lưu giữ tất cả các từ bạn đã tra vào bộ thẻ ôn tập cá nhân."
+          },
+          {
+            "en": "Fresh milk keeps for about a week in the fridge.",
+            "vi": "Sữa tươi bảo quản được khoảng một tuần trong tủ lạnh."
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Tiếp tục làm gì; duy trì trạng thái",
+        "englishGloss": "To continue doing something or remain in a state",
+        "nuanceNote": "Cấu trúc: keep + V-ing / keep + tính từ",
+        "examples": [
+          {
+            "en": "Keep practicing every day, even for just ten minutes.",
+            "vi": "Hãy tiếp tục luyện tập mỗi ngày, dù chỉ mười phút."
+          },
+          {
+            "en": "A warm cup of ginger tea will keep you cozy.",
+            "vi": "Một tách trà gừng ấm sẽ giữ cho bạn thấy dễ chịu."
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Giữ (lời hứa, bí mật, nhật ký); ngăn không cho ai làm gì",
+        "englishGloss": "To honor a promise; to prevent someone from doing something",
+        "nuanceNote": "Cấu trúc: keep someone from doing something",
+        "examples": [
+          {
+            "en": "She keeps a small notebook to jot down interesting phrases.",
+            "vi": "Cô ấy giữ một cuốn sổ nhỏ để ghi lại các cụm từ hay."
+          },
+          {
+            "en": "The heavy rain kept us from going outside.",
+            "vi": "Cơn mưa lớn khiến chúng tôi không thể ra ngoài."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "keep in touch",
+        "meaning": "Giữ liên lạc",
+        "example": "Let's keep in touch after the course ends."
+      },
+      {
+        "phrase": "keep track of",
+        "meaning": "Theo dõi, nắm bắt tiến độ",
+        "example": "The app helps you keep track of words you might forget."
+      },
+      {
+        "phrase": "keep up with",
+        "meaning": "Theo kịp, bắt kịp",
+        "example": "Reading daily helps you keep up with modern expressions."
+      },
+      {
+        "phrase": "keep an eye on",
+        "meaning": "Để mắt tới, trông chừng",
+        "example": "Can you keep an eye on my bag for a second?"
+      }
+    ]
+  },
+  {
+    "word": "lead",
+    "ipaUk": "/liːd/ (v) · /led/ (n)",
+    "ipaUs": "/liːd/ (v) · /led/ (n)",
+    "cefr": "A2",
+    "topic": "Công việc",
+    "illustrationKey": "compass",
+    "wordFamily": [
+      "leader (n)",
+      "leadership (n)",
+      "leading (adj)",
+      "mislead (v)"
+    ],
+    "synonyms": [
+      "guide",
+      "direct",
+      "result in",
+      "advantage"
+    ],
+    "senses": [
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Dẫn đường, lãnh đạo, dẫn dắt",
+        "englishGloss": "To guide someone or be in charge of a group",
+        "nuanceNote": "Phát âm /liːd/, quá khứ: led",
+        "examples": [
+          {
+            "en": "A local guide led the hikers safely up the mountain trail.",
+            "vi": "Một hướng dẫn viên địa phương dẫn đoàn leo núi đi an toàn lên đường mòn."
+          },
+          {
+            "en": "She leads a research team focused on renewable energy.",
+            "vi": "Cô ấy dẫn dắt một nhóm nghiên cứu về năng lượng tái tạo."
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Dẫn đến (kết quả, hậu quả)",
+        "englishGloss": "To cause something to happen",
+        "nuanceNote": "Đi với giới từ 'to': lead to",
+        "examples": [
+          {
+            "en": "Lack of sleep can easily lead to poor concentration.",
+            "vi": "Thiếu ngủ có thể dễ dàng dẫn đến kém tập trung."
+          },
+          {
+            "en": "One small misunderstanding led to a long debate.",
+            "vi": "Một hiểu lầm nhỏ đã dẫn đến cuộc tranh luận kéo dài."
+          }
+        ]
+      },
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Vị trí dẫn đầu; manh mối; kim loại chì (/led/)",
+        "englishGloss": "First place; a clue; a heavy grey metal",
+        "nuanceNote": "Chú ý phát âm /led/ khi mang nghĩa 'kim loại chì'",
+        "examples": [
+          {
+            "en": "The home team took an early lead in the first half.",
+            "vi": "Đội chủ nhà sớm vươn lên dẫn trước trong hiệp một."
+          },
+          {
+            "en": "Old water pipes were sometimes made of lead.",
+            "vi": "Các ống nước cũ đôi khi được làm bằng chì."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "lead to",
+        "meaning": "Dẫn tới, gây ra",
+        "example": "Consistent review leads to long-term retention."
+      },
+      {
+        "phrase": "take the lead",
+        "meaning": "Chủ động dẫn đầu, tiên phong",
+        "example": "She took the lead in designing the new workflow."
+      },
+      {
+        "phrase": "follow someone's lead",
+        "meaning": "Làm theo gương hoặc hướng dẫn của ai",
+        "example": "Other clinics soon followed their lead."
+      },
+      {
+        "phrase": "lead a healthy life",
+        "meaning": "Sống một cuộc sống lành mạnh",
+        "example": "Balanced meals and exercise help you lead a healthy life."
+      }
+    ]
+  },
+  {
+    "word": "light",
+    "ipaUk": "/laɪt/",
+    "ipaUs": "/laɪt/",
+    "cefr": "A1",
+    "topic": "Tự nhiên",
+    "illustrationKey": "light",
+    "wordFamily": [
+      "lighten (v)",
+      "lightly (adv)",
+      "lighter (n)",
+      "highlight (v/n)",
+      "enlighten (v)"
+    ],
+    "synonyms": [
+      "illumination",
+      "bright",
+      "pale",
+      "gentle",
+      "ignite"
+    ],
+    "senses": [
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Ánh sáng; bóng đèn; góc nhìn (nghĩa bóng)",
+        "englishGloss": "Natural or artificial illumination; a way of understanding something",
+        "nuanceNote": "Có cả nghĩa đen (ánh sáng) và nghĩa bóng (khía cạnh)",
+        "examples": [
+          {
+            "en": "Morning light streamed through the bedroom curtains.",
+            "vi": "Ánh sáng buổi sáng chiếu xuyên qua rèm cửa phòng ngủ."
+          },
+          {
+            "en": "The new evidence showed the problem in a completely different light.",
+            "vi": "Bằng chứng mới cho thấy vấn đề dưới một góc nhìn hoàn toàn khác."
+          }
+        ]
+      },
+      {
+        "pos": "Tính từ",
+        "vietnameseMeaning": "Nhẹ (trọng lượng, mức độ); nhạt (màu sắc)",
+        "englishGloss": "Not heavy; not intense; pale in color",
+        "nuanceNote": "Trái nghĩa với 'heavy' hoặc 'dark'",
+        "examples": [
+          {
+            "en": "Pack light clothing because the weather will be warm.",
+            "vi": "Hãy mang theo quần áo nhẹ vì thời tiết sẽ ấm áp."
+          },
+          {
+            "en": "She had a light dinner of soup and salad.",
+            "vi": "Cô ấy ăn một bữa tối nhẹ gồm súp và salad."
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Thắp sáng, châm lửa; bừng sáng (khuôn mặt)",
+        "englishGloss": "To start a fire or illuminate; to become bright with emotion",
+        "nuanceNote": "Quá khứ: lit hoặc lighted",
+        "examples": [
+          {
+            "en": "They lit candles when the power went out.",
+            "vi": "Họ thắp nến khi mất điện."
+          },
+          {
+            "en": "Her face lit up when she heard the good news.",
+            "vi": "Khuôn mặt cô ấy bừng sáng khi nghe tin vui."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "shed light on",
+        "meaning": "Làm sáng tỏ vấn đề gì",
+        "example": "This study sheds light on how memory works."
+      },
+      {
+        "phrase": "in light of",
+        "meaning": "Xét đến, dựa trên (tình hình mới)",
+        "example": "In light of the rain, we moved the picnic indoors."
+      },
+      {
+        "phrase": "travel light",
+        "meaning": "Đi du lịch với hành lý gọn nhẹ",
+        "example": "I prefer to travel light with just a backpack."
+      },
+      {
+        "phrase": "light sleeper",
+        "meaning": "Người ngủ thính, dễ tỉnh giấc",
+        "example": "As a light sleeper, even soft noises wake him up."
+      }
+    ]
+  },
+  {
+    "word": "match",
+    "ipaUk": "/mætʃ/",
+    "ipaUs": "/mætʃ/",
+    "cefr": "A2",
+    "topic": "Đời sống",
+    "illustrationKey": "spark",
+    "wordFamily": [
+      "matching (adj)",
+      "unmatched (adj)",
+      "mismatch (n/v)"
+    ],
+    "synonyms": [
+      "contest",
+      "correspond",
+      "suit",
+      "equal"
+    ],
+    "senses": [
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Trận đấu thể thao; que diêm",
+        "englishGloss": "A sports competition; a small wooden stick used to light a fire",
+        "nuanceNote": "Hai nghĩa danh từ hoàn toàn khác nhau dựa theo ngữ cảnh",
+        "examples": [
+          {
+            "en": "Did you watch the football match last night?",
+            "vi": "Bạn có xem trận bóng đá tối qua không?"
+          },
+          {
+            "en": "He struck a match to light the camping stove.",
+            "vi": "Anh ấy quẹt một que diêm để châm bếp cắm trại."
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Khớp với, hợp nhau, tương xứng",
+        "englishGloss": "To look good together or be equal/corresponding to something",
+        "nuanceNote": "Dùng nhiều trong thời trang, học tập (nối từ) và so sánh",
+        "examples": [
+          {
+            "en": "Your shoes match your jacket nicely.",
+            "vi": "Đôi giày của bạn rất hợp với chiếc áo khoác."
+          },
+          {
+            "en": "Match each English idiom with its Vietnamese meaning.",
+            "vi": "Hãy nối mỗi thành ngữ tiếng Anh với nghĩa tiếng Việt tương ứng."
+          }
+        ]
+      },
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Đối thủ xứng tầm; cặp đôi hoàn hảo",
+        "englishGloss": "A person or thing equal to another in quality or compatibility",
+        "nuanceNote": "Rất hay xuất hiện trong thành ngữ",
+        "examples": [
+          {
+            "en": "The chess champion finally met his match.",
+            "vi": "Nhà vô địch cờ vua cuối cùng cũng gặp đối thủ xứng tầm."
+          },
+          {
+            "en": "Coffee and rainy mornings are a perfect match.",
+            "vi": "Cà phê và những buổi sáng mưa là sự kết hợp hoàn hảo."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "a perfect match",
+        "meaning": "Cặp đôi / sự kết hợp hoàn hảo",
+        "example": "Her skills are a perfect match for this role."
+      },
+      {
+        "phrase": "meet one's match",
+        "meaning": "Gặp đối thủ xứng tầm",
+        "example": "He met his match in the final round."
+      },
+      {
+        "phrase": "mix and match",
+        "meaning": "Phối hợp linh hoạt nhiều món khác nhau",
+        "example": "You can mix and match different study modes."
+      },
+      {
+        "phrase": "no match for",
+        "meaning": "Không phải đối thủ của",
+        "example": "Rote memorization is no match for spaced repetition."
+      }
+    ]
+  },
+  {
+    "word": "matter",
+    "ipaUk": "/ˈmætə(r)/",
+    "ipaUs": "/ˈmætər/",
+    "cefr": "A2",
+    "topic": "Giao tiếp",
+    "illustrationKey": "mind",
+    "wordFamily": [
+      "material (n/adj)"
+    ],
+    "synonyms": [
+      "subject",
+      "substance",
+      "count",
+      "be important"
+    ],
+    "senses": [
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Vấn đề, sự việc; vật chất (khoa học)",
+        "englishGloss": "A situation or subject to deal with; physical substance",
+        "nuanceNote": "Cụm 'What's the matter?' (Có chuyện gì thế?)",
+        "examples": [
+          {
+            "en": "It's only a matter of time before you notice your progress.",
+            "vi": "Chỉ là vấn đề thời gian trước khi bạn nhận thấy sự tiến bộ của mình."
+          },
+          {
+            "en": "Please treat this as an urgent matter.",
+            "vi": "Xin hãy xem đây là một việc khẩn cấp."
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Có ý nghĩa quan trọng, đáng kể",
+        "englishGloss": "To be important or have a significant effect",
+        "nuanceNote": "Dùng cực nhiều trong câu: 'It doesn't matter' / 'Consistency matters'",
+        "examples": [
+          {
+            "en": "In language learning, daily consistency matters more than marathon sessions.",
+            "vi": "Trong học ngoại ngữ, sự đều đặn hằng ngày quan trọng hơn những buổi học dồn kéo dài."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "as a matter of fact",
+        "meaning": "Thực tế là, thật ra thì",
+        "example": "As a matter of fact, I use this dictionary every morning."
+      },
+      {
+        "phrase": "no matter what",
+        "meaning": "Dù có chuyện gì đi nữa",
+        "example": "Review five words a day, no matter how busy you are."
+      },
+      {
+        "phrase": "a matter of time",
+        "meaning": "Chỉ là vấn đề thời gian",
+        "example": "Fluency is just a matter of time with the right habits."
+      }
+    ]
+  },
+  {
+    "word": "mean",
+    "ipaUk": "/miːn/",
+    "ipaUs": "/miːn/",
+    "cefr": "A1",
+    "topic": "Giao tiếp",
+    "illustrationKey": "mind",
+    "wordFamily": [
+      "meaning (n)",
+      "meaningful (adj)",
+      "meaningless (adj)",
+      "means (n)"
+    ],
+    "synonyms": [
+      "signify",
+      "intend",
+      "unkind",
+      "average"
+    ],
+    "senses": [
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Có nghĩa là; có ý định",
+        "englishGloss": "To express or represent a concept; to intend to say or do something",
+        "nuanceNote": "Quá khứ: meant (/ment/)",
+        "examples": [
+          {
+            "en": "What does this phrase mean in everyday conversation?",
+            "vi": "Cụm từ này có nghĩa là gì trong giao tiếp hằng ngày?"
+          },
+          {
+            "en": "I didn't mean to interrupt you while you were speaking.",
+            "vi": "Tôi không cố ý ngắt lời bạn khi bạn đang nói."
+          }
+        ]
+      },
+      {
+        "pos": "Tính từ",
+        "vietnameseMeaning": "Xấu tính, cay nghiệt; keo kiệt (Anh–Anh)",
+        "englishGloss": "Unkind or cruel; unwilling to share or spend money",
+        "nuanceNote": "Nghĩa tính từ hoàn toàn khác với nghĩa động từ",
+        "examples": [
+          {
+            "en": "It was mean of him to laugh at her pronunciation.",
+            "vi": "Anh ấy thật xấu tính khi cười nhạo cách phát âm của cô ấy."
+          },
+          {
+            "en": "Don't be so mean—share some snacks with your brother.",
+            "vi": "Đừng keo kiệt thế—chia ít đồ ăn vặt cho em trai đi."
+          }
+        ]
+      },
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Giá trị trung bình (toán học/thống kê)",
+        "englishGloss": "The average value of a set of numbers",
+        "nuanceNote": "Lưu ý: 'means' (số nhiều) có nghĩa là 'phương tiện' hoặc 'tài chính'",
+        "examples": [
+          {
+            "en": "The mean temperature in July reached 33 degrees.",
+            "vi": "Nhiệt độ trung bình trong tháng Bảy đạt 33 độ."
+          },
+          {
+            "en": "Reading is an effective means of expanding vocabulary.",
+            "vi": "Đọc sách là một phương tiện hiệu quả để mở rộng vốn từ."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "by all means",
+        "meaning": "Tất nhiên rồi, cứ tự nhiên",
+        "example": "May I borrow your pen? — By all means!"
+      },
+      {
+        "phrase": "by no means",
+        "meaning": "Hoàn toàn không, không đời nào",
+        "example": "Learning a language is by no means impossible at any age."
+      },
+      {
+        "phrase": "mean well",
+        "meaning": "Có ý tốt",
+        "example": "His advice sounded strict, but he really means well."
+      },
+      {
+        "phrase": "be meant to",
+        "meaning": "Được dự định / có bổn phận phải làm gì",
+        "example": "This app is meant to make daily review effortless."
+      }
+    ]
+  },
+  {
+    "word": "measure",
+    "ipaUk": "/ˈmeʒə(r)/",
+    "ipaUs": "/ˈmeʒər/",
+    "cefr": "B1",
+    "topic": "Học thuật",
+    "illustrationKey": "balance",
+    "wordFamily": [
+      "measurement (n)",
+      "measurable (adj)",
+      "immeasurable (adj)"
+    ],
+    "synonyms": [
+      "gauge",
+      "assess",
+      "step",
+      "action"
+    ],
+    "senses": [
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Đo lường, đánh giá (kích thước, hiệu quả)",
+        "englishGloss": "To find the exact size, amount, or degree of something",
+        "nuanceNote": "Nghĩa gốc rất phổ biến",
+        "examples": [
+          {
+            "en": "Spaced repetition apps measure memory stability for each card.",
+            "vi": "Các ứng dụng lặp lại ngắt quãng đo lường độ ổn định trí nhớ của từng thẻ từ."
+          }
+        ]
+      },
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Biện pháp (thường dùng số nhiều: measures); thước đo",
+        "englishGloss": "An official action taken to achieve a goal; a standard unit or indicator",
+        "nuanceNote": "Cụm 'take measures' (thực hiện các biện pháp)",
+        "examples": [
+          {
+            "en": "Simple preventive measures protect your health far better than late treatment.",
+            "vi": "Các biện pháp phòng ngừa đơn giản bảo vệ sức khỏe tốt hơn nhiều so với điều trị muộn."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "take measures",
+        "meaning": "Áp dụng các biện pháp",
+        "example": "The city took measures to improve pedestrian safety."
+      },
+      {
+        "phrase": "for good measure",
+        "meaning": "Thêm vào cho chắc chắn / trọn vẹn",
+        "example": "Add one extra example sentence for good measure."
+      },
+      {
+        "phrase": "beyond measure",
+        "meaning": "Vô cùng, không thể đo đếm hết",
+        "example": "Her kindness helped us beyond measure."
+      }
+    ]
+  },
+  {
+    "word": "mind",
+    "ipaUk": "/maɪnd/",
+    "ipaUs": "/maɪnd/",
+    "cefr": "A2",
+    "topic": "Cảm xúc",
+    "illustrationKey": "mind",
+    "wordFamily": [
+      "mindful (adj)",
+      "mindset (n)",
+      "remind (v)",
+      "open-minded (adj)"
+    ],
+    "synonyms": [
+      "brain",
+      "intellect",
+      "care",
+      "object"
+    ],
+    "senses": [
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Tâm trí, trí óc, suy nghĩ",
+        "englishGloss": "The part of a person that thinks, remembers, and feels",
+        "nuanceNote": "Cốt lõi của hàng chục thành ngữ tiếng Anh",
+        "examples": [
+          {
+            "en": "A quiet walk after work always clears my mind.",
+            "vi": "Đi bộ yên tĩnh sau giờ làm luôn giúp tâm trí tôi thư thái."
+          },
+          {
+            "en": "She changed her mind and decided to join the workshop.",
+            "vi": "Cô ấy đã đổi ý và quyết định tham gia hội thảo."
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Phiền lòng, bận tâm; để ý, cẩn thận",
+        "englishGloss": "To feel annoyed or worried about something; to be careful of",
+        "nuanceNote": "Rất lịch sự khi nhờ vả: 'Would you mind + V-ing?'",
+        "examples": [
+          {
+            "en": "Would you mind speaking a little more slowly?",
+            "vi": "Bạn có phiền nói chậm lại một chút không?"
+          },
+          {
+            "en": "Mind the step when you exit the train.",
+            "vi": "Hãy cẩn thận bậc bước khi bạn xuống tàu."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "make up one's mind",
+        "meaning": "Đưa ra quyết định",
+        "example": "I still haven't made up my mind about which book to read."
+      },
+      {
+        "phrase": "peace of mind",
+        "meaning": "Sự an tâm, thanh thản",
+        "example": "Having offline backups gives me real peace of mind."
+      },
+      {
+        "phrase": "never mind",
+        "meaning": "Không sao đâu, đừng bận tâm",
+        "example": "Never mind the mistake—just try again."
+      },
+      {
+        "phrase": "keep in mind",
+        "meaning": "Ghi nhớ trong đầu",
+        "example": "Keep in mind that English words often have multiple meanings."
+      }
+    ]
+  },
+  {
+    "word": "note",
+    "ipaUk": "/nəʊt/",
+    "ipaUs": "/noʊt/",
+    "cefr": "A2",
+    "topic": "Giao tiếp",
+    "illustrationKey": "book",
+    "wordFamily": [
+      "notable (adj)",
+      "notebook (n)",
+      "notify (v)",
+      "noteworthy (adj)"
+    ],
+    "synonyms": [
+      "memo",
+      "tone",
+      "notice",
+      "banknote"
+    ],
+    "senses": [
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Ghi chú, mẩu giấy nhắn; nốt nhạc; tờ tiền giấy (Anh–Anh)",
+        "englishGloss": "A short written record; a musical sound; a piece of paper money",
+        "nuanceNote": "Đa nghĩa theo từng lĩnh vực",
+        "examples": [
+          {
+            "en": "She left a short note on the fridge to remind me.",
+            "vi": "Cô ấy để lại một mẩu giấy nhắn ngắn trên tủ lạnh để nhắc tôi."
+          },
+          {
+            "en": "The singer hit the highest note effortlessly.",
+            "vi": "Ca sĩ lên nốt cao nhất một cách nhẹ nhàng."
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Lưu ý, nhận thấy; ghi nhận lại",
+        "englishGloss": "To pay careful attention to or mention something important",
+        "nuanceNote": "Thường dùng trong văn phong trang trọng hoặc hướng dẫn",
+        "examples": [
+          {
+            "en": "Please note that the clinic opens at 5 p.m. on weekdays.",
+            "vi": "Xin lưu ý phòng khám mở cửa lúc 5 giờ chiều các ngày trong tuần."
+          },
+          {
+            "en": "Researchers noted a steady improvement in recall scores.",
+            "vi": "Các nhà nghiên cứu ghi nhận sự cải thiện ổn định về điểm ghi nhớ."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "take notes",
+        "meaning": "Ghi chép",
+        "example": "Taking notes in your own words deepens understanding."
+      },
+      {
+        "phrase": "take note of",
+        "meaning": "Chú ý đặc biệt đến",
+        "example": "Take note of how the preposition changes the meaning."
+      },
+      {
+        "phrase": "on a positive note",
+        "meaning": "Kết lại bằng một điểm tích cực",
+        "example": "Let's end the meeting on a positive note."
+      },
+      {
+        "phrase": "make a mental note",
+        "meaning": "Ghi nhớ nhanh trong đầu",
+        "example": "I made a mental note to review that idiom tonight."
+      }
+    ]
+  },
+  {
+    "word": "nurture",
+    "ipaUk": "/ˈnɜːtʃə(r)/",
+    "ipaUs": "/ˈnɜːrtʃər/",
+    "cefr": "B2",
+    "topic": "Con người",
+    "illustrationKey": "nature",
+    "wordFamily": [
+      "nurturing (adj)"
+    ],
+    "synonyms": [
+      "foster",
+      "cultivate",
+      "encourage",
+      "care for"
+    ],
+    "senses": [
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Nuôi dưỡng, vun đắp (trẻ em, tài năng, thói quen, mối quan hệ)",
+        "englishGloss": "To care for and encourage the growth or development of someone or something",
+        "nuanceNote": "Sắc thái ấm áp, tích cực hơn 'raise'",
+        "examples": [
+          {
+            "en": "Reading bedtime stories nurtures a lifelong love of language.",
+            "vi": "Đọc truyện trước khi ngủ nuôi dưỡng tình yêu ngôn ngữ suốt đời."
+          },
+          {
+            "en": "Good mentors nurture curiosity rather than just giving answers.",
+            "vi": "Những người thầy giỏi vun đắp sự tò mò thay vì chỉ đưa ra đáp án."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "nature versus nurture",
+        "meaning": "Bẩm sinh đối lập với sự nuôi dưỡng / môi trường",
+        "example": "Psychologists have long debated nature versus nurture."
+      },
+      {
+        "phrase": "nurture a habit",
+        "meaning": "Vun đắp một thói quen",
+        "example": "Nurture a calm ten-minute study habit every evening."
+      }
+    ]
+  },
+  {
+    "word": "order",
+    "ipaUk": "/ˈɔːdə(r)/",
+    "ipaUs": "/ˈɔːrdər/",
+    "cefr": "A2",
+    "topic": "Công việc",
+    "illustrationKey": "structure",
+    "wordFamily": [
+      "orderly (adj)",
+      "disorder (n)",
+      "reorder (v)"
+    ],
+    "synonyms": [
+      "sequence",
+      "command",
+      "request",
+      "arrangement"
+    ],
+    "senses": [
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Thứ tự, trật tự; đơn đặt hàng; mệnh lệnh",
+        "englishGloss": "The arrangement of things; a request for goods/food; an official instruction",
+        "nuanceNote": "Xuất hiện liên tục trong mọi tình huống giao tiếp",
+        "examples": [
+          {
+            "en": "The dictionary lists words in alphabetical order.",
+            "vi": "Từ điển sắp xếp các từ theo thứ tự bảng chữ cái."
+          },
+          {
+            "en": "Our food order arrived hot and fresh.",
+            "vi": "Đơn đặt đồ ăn của chúng tôi đến nơi vẫn còn nóng hổi."
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Đặt hàng, gọi món; ra lệnh",
+        "englishGloss": "To request food or goods; to command someone to do something",
+        "nuanceNote": "Dùng phổ biến ở nhà hàng và mua sắm",
+        "examples": [
+          {
+            "en": "We ordered two cups of iced Vietnamese coffee.",
+            "vi": "Chúng tôi gọi hai ly cà phê đá Việt Nam."
+          },
+          {
+            "en": "The doctor ordered a few routine blood tests.",
+            "vi": "Bác sĩ chỉ định một vài xét nghiệm máu thường quy."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "in order to",
+        "meaning": "Để mà (chỉ mục đích)",
+        "example": "Review regularly in order to retain new vocabulary."
+      },
+      {
+        "phrase": "out of order",
+        "meaning": "Bị hỏng (máy móc); không đúng thứ tự",
+        "example": "The elevator is temporarily out of order."
+      },
+      {
+        "phrase": "in alphabetical order",
+        "meaning": "Theo thứ tự bảng chữ cái",
+        "example": "Sort the contact names in alphabetical order."
+      },
+      {
+        "phrase": "place an order",
+        "meaning": "Đặt một đơn hàng",
+        "example": "She placed an order for three English novels online."
+      }
+    ]
+  },
+  {
+    "word": "pass",
+    "ipaUk": "/pɑːs/",
+    "ipaUs": "/pæs/",
+    "cefr": "A2",
+    "topic": "Di chuyển",
+    "illustrationKey": "motion",
+    "wordFamily": [
+      "passage (n)",
+      "passenger (n)",
+      "passerby (n)",
+      "bypass (v/n)"
+    ],
+    "synonyms": [
+      "go by",
+      "hand",
+      "succeed",
+      "ticket"
+    ],
+    "senses": [
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Đi qua, trôi qua (thời gian); chuyền tay",
+        "englishGloss": "To move past something; to go by (time); to hand something to someone",
+        "nuanceNote": "Đa nghĩa rất linh hoạt",
+        "examples": [
+          {
+            "en": "Could you please pass me the salt?",
+            "vi": "Bạn làm ơn chuyền giúp tôi lọ muối được không?"
+          },
+          {
+            "en": "Three hours passed before we noticed how late it was.",
+            "vi": "Ba tiếng đồng hồ trôi qua trước khi chúng tôi nhận ra đã muộn thế nào."
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Thi đỗ, vượt qua; thông qua (đạo luật)",
+        "englishGloss": "To succeed in an exam; to officially approve a law",
+        "nuanceNote": "Trái nghĩa với 'fail'",
+        "examples": [
+          {
+            "en": "She studied diligently and passed the IELTS exam with flying colors.",
+            "vi": "Cô ấy học chăm chỉ và đỗ kỳ thi IELTS với kết quả xuất sắc."
+          },
+          {
+            "en": "Parliament passed a new law protecting consumer privacy.",
+            "vi": "Quốc hội đã thông qua đạo luật mới bảo vệ quyền riêng tư người tiêu dùng."
+          }
+        ]
+      },
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Thẻ ra vào, vé thông hành; đường đèo núi",
+        "englishGloss": "An official ticket or permit; a road through mountains",
+        "nuanceNote": "Ví dụ: boarding pass (thẻ lên máy bay), Hai Van Pass (đèo Hải Vân)",
+        "examples": [
+          {
+            "en": "Keep your boarding pass ready at the departure gate.",
+            "vi": "Hãy cầm sẵn thẻ lên máy bay tại cửa khởi hành."
+          },
+          {
+            "en": "The view from the mountain pass was breathtaking.",
+            "vi": "Khung cảnh từ trên đèo núi đẹp ngoạn mục."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "pass away",
+        "meaning": "Qua đời (cách nói trang trọng, nhẹ nhàng)",
+        "example": "Her grandfather passed away peacefully at ninety."
+      },
+      {
+        "phrase": "pass down",
+        "meaning": "Truyền lại cho thế hệ sau",
+        "example": "Traditional recipes are passed down through generations."
+      },
+      {
+        "phrase": "pass out",
+        "meaning": "Ngất xỉu; phân phát",
+        "example": "He almost passed out from the extreme heat."
+      },
+      {
+        "phrase": "pass up (an opportunity)",
+        "meaning": "Bỏ lỡ (một cơ hội)",
+        "example": "That scholarship was too good to pass up."
+      }
+    ]
+  },
+  {
+    "word": "perspective",
+    "ipaUk": "/pəˈspektɪv/",
+    "ipaUs": "/pərˈspektɪv/",
+    "cefr": "B2",
+    "topic": "Học thuật",
+    "illustrationKey": "compass",
+    "wordFamily": [
+      "perspectival (adj)"
+    ],
+    "synonyms": [
+      "viewpoint",
+      "outlook",
+      "angle",
+      "proportion"
+    ],
+    "senses": [
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Góc nhìn, quan điểm; luật phối cảnh (hội họa)",
+        "englishGloss": "A particular attitude or way of viewing something; artistic representation of depth",
+        "nuanceNote": "Rất hay dùng trong thảo luận sâu và bài luận",
+        "examples": [
+          {
+            "en": "Traveling to new places broadens your perspective on life.",
+            "vi": "Du lịch đến những vùng đất mới mở rộng góc nhìn của bạn về cuộc sống."
+          },
+          {
+            "en": "Stepping back helps put small daily worries into perspective.",
+            "vi": "Lùi lại một bước giúp bạn nhìn nhận đúng tầm quan trọng của những lo âu hằng ngày."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "put things into perspective",
+        "meaning": "Nhìn nhận sự việc đúng mức độ, không phóng đại",
+        "example": "A quiet walk always puts my worries into perspective."
+      },
+      {
+        "phrase": "from a practical perspective",
+        "meaning": "Dưới góc độ thực tế",
+        "example": "From a practical perspective, offline access is essential."
+      }
+    ]
+  },
+  {
+    "word": "point",
+    "ipaUk": "/pɔɪnt/",
+    "ipaUs": "/pɔɪnt/",
+    "cefr": "A2",
+    "topic": "Giao tiếp",
+    "illustrationKey": "compass",
+    "wordFamily": [
+      "pointer (n)",
+      "pointless (adj)",
+      "pointed (adj)",
+      "disappoint (v)"
+    ],
+    "synonyms": [
+      "idea",
+      "score",
+      "purpose",
+      "indicate"
+    ],
+    "senses": [
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Luận điểm, ý chính; mục đích; điểm số; thời điểm",
+        "englishGloss": "An idea or argument; a purpose; a unit of scoring; a moment in time",
+        "nuanceNote": "Rất hay dùng trong tranh luận và thuyết trình",
+        "examples": [
+          {
+            "en": "You make a very valid point about learning phrases instead of isolated words.",
+            "vi": "Bạn nêu ra một luận điểm rất xác đáng về việc học theo cụm từ thay vì từ rời rạc."
+          },
+          {
+            "en": "There is no point in worrying about things you cannot control.",
+            "vi": "Chẳng ích gì khi lo lắng về những điều bạn không thể kiểm soát."
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Chỉ tay vào; hướng về phía; chỉ ra",
+        "englishGloss": "To direct someone's attention toward something using a finger or sign",
+        "nuanceNote": "Đi với 'at', 'to', hoặc 'out'",
+        "examples": [
+          {
+            "en": "The child pointed at the colorful kite in the sky.",
+            "vi": "Đứa trẻ chỉ tay lên chiếc diều đầy màu sắc trên bầu trời."
+          },
+          {
+            "en": "All signs point to a strong recovery this year.",
+            "vi": "Mọi dấu hiệu đều chỉ ra một sự phục hồi mạnh mẽ trong năm nay."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "point out",
+        "meaning": "Chỉ ra, lưu ý điều gì",
+        "example": "Thank you for pointing out that subtle difference."
+      },
+      {
+        "phrase": "get to the point",
+        "meaning": "Đi thẳng vào vấn đề",
+        "example": "Let's get straight to the point to save time."
+      },
+      {
+        "phrase": "point of view",
+        "meaning": "Quan điểm, góc nhìn",
+        "example": "Try to see the situation from her point of view."
+      },
+      {
+        "phrase": "turning point",
+        "meaning": "Bước ngoặt",
+        "example": "Moving to a new city was a major turning point in his life."
+      }
+    ]
+  },
+  {
+    "word": "present",
+    "ipaUk": "/ˈpreznt/ (n/adj) · /prɪˈzent/ (v)",
+    "ipaUs": "/ˈpreznt/ (n/adj) · /prɪˈzent/ (v)",
+    "cefr": "A2",
+    "topic": "Thời gian",
+    "illustrationKey": "time",
+    "wordFamily": [
+      "presence (n)",
+      "presentation (n)",
+      "represent (v)"
+    ],
+    "synonyms": [
+      "gift",
+      "current",
+      "introduce",
+      "attend"
+    ],
+    "senses": [
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Món quà; thời điểm hiện tại",
+        "englishGloss": "A gift; the time happening right now",
+        "nuanceNote": "Trọng âm rơi vào âm tiết thứ nhất: /ˈpreznt/",
+        "examples": [
+          {
+            "en": "She wrapped the birthday present in recycled craft paper.",
+            "vi": "Cô ấy gói món quà sinh nhật bằng giấy thủ công tái chế."
+          },
+          {
+            "en": "Focus on the present rather than regretting the past.",
+            "vi": "Hãy tập trung vào hiện tại thay vì tiếc nuối quá khứ."
+          }
+        ]
+      },
+      {
+        "pos": "Tính từ",
+        "vietnameseMeaning": "Có mặt; hiện tại, đương thời",
+        "englishGloss": "Being in a particular place; existing now",
+        "nuanceNote": "Trái nghĩa với 'absent' (vắng mặt)",
+        "examples": [
+          {
+            "en": "All twenty students were present for the morning lecture.",
+            "vi": "Tất cả hai mươi học viên đều có mặt trong buổi giảng sáng."
+          },
+          {
+            "en": "Our present schedule works well for the whole family.",
+            "vi": "Lịch trình hiện tại của chúng tôi rất phù hợp cho cả gia đình."
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Trình bày, thuyết trình; trao tặng; gây ra (thách thức)",
+        "englishGloss": "To show or explain formally; to award; to cause a challenge",
+        "nuanceNote": "Trọng âm đổi sang âm tiết thứ hai: /prɪˈzent/",
+        "examples": [
+          {
+            "en": "He will present his findings at the annual conference.",
+            "vi": "Anh ấy sẽ trình bày kết quả nghiên cứu tại hội nghị thường niên."
+          },
+          {
+            "en": "Learning English phrasal verbs can present a real challenge.",
+            "vi": "Học cụm động từ tiếng Anh có thể là một thách thức thực sự."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "at present",
+        "meaning": "Hiện tại, lúc này",
+        "example": "At present, the app works completely offline."
+      },
+      {
+        "phrase": "for the present",
+        "meaning": "Tạm thời lúc này",
+        "example": "That solution is good enough for the present."
+      },
+      {
+        "phrase": "present an opportunity",
+        "meaning": "Mang lại một cơ hội",
+        "example": "Every mistake presents an opportunity to learn."
+      }
+    ]
+  },
+  {
+    "word": "raise",
+    "ipaUk": "/reɪz/",
+    "ipaUs": "/reɪz/",
+    "cefr": "A2",
+    "topic": "Công việc",
+    "illustrationKey": "growth",
+    "wordFamily": [
+      "fundraiser (n)",
+      "appraise (v)"
+    ],
+    "synonyms": [
+      "lift",
+      "increase",
+      "nurture",
+      "mention"
+    ],
+    "senses": [
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Giơ lên, nâng lên; tăng (giá, mức độ)",
+        "englishGloss": "To lift something higher; to increase an amount or level",
+        "nuanceNote": "Ngoại động từ (luôn cần tân ngữ), khác với 'rise' (tự tăng)",
+        "examples": [
+          {
+            "en": "Please raise your hand if you have any questions.",
+            "vi": "Xin vui lòng giơ tay nếu bạn có câu hỏi."
+          },
+          {
+            "en": "The café had to raise its prices due to higher bean costs.",
+            "vi": "Quán cà phê buộc phải tăng giá do chi phí hạt cà phê tăng."
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Nuôi dưỡng (con cái, vật nuôi); gây quỹ; nêu ra (câu hỏi, vấn đề)",
+        "englishGloss": "To care for children until grown; to collect money; to bring up a topic",
+        "nuanceNote": "Rất giàu sắc thái nghĩa trong đời sống",
+        "examples": [
+          {
+            "en": "They raised three children in a quiet coastal town.",
+            "vi": "Họ nuôi dạy ba người con ở một thị trấn ven biển yên bình."
+          },
+          {
+            "en": "The charity concert raised funds for rural schools.",
+            "vi": "Buổi hòa nhạc từ thiện đã gây quỹ cho các trường học vùng nông thôn."
+          }
+        ]
+      },
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Sự tăng lương (Anh–Mỹ)",
+        "englishGloss": "An increase in salary",
+        "nuanceNote": "Trong Anh–Anh thường dùng 'pay rise'",
+        "examples": [
+          {
+            "en": "After a strong year, she received a well-deserved raise.",
+            "vi": "Sau một năm làm việc xuất sắc, cô ấy nhận được mức tăng lương xứng đáng."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "raise awareness",
+        "meaning": "Nâng cao nhận thức",
+        "example": "The campaign aims to raise awareness about mental health."
+      },
+      {
+        "phrase": "raise a question",
+        "meaning": "Đặt ra một câu hỏi / nghi vấn",
+        "example": "His remark raised an interesting question."
+      },
+      {
+        "phrase": "raise the bar",
+        "meaning": "Nâng cao tiêu chuẩn",
+        "example": "This update really raises the bar for offline apps."
+      },
+      {
+        "phrase": "raise funds",
+        "meaning": "Gây quỹ",
+        "example": "Volunteers worked together to raise funds for flood relief."
+      }
+    ]
+  },
+  {
+    "word": "reflect",
+    "ipaUk": "/rɪˈflekt/",
+    "ipaUs": "/rɪˈflekt/",
+    "cefr": "B1",
+    "topic": "Cảm xúc",
+    "illustrationKey": "light",
+    "wordFamily": [
+      "reflection (n)",
+      "reflective (adj)",
+      "reflector (n)"
+    ],
+    "synonyms": [
+      "mirror",
+      "show",
+      "ponder",
+      "consider"
+    ],
+    "senses": [
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Phản chiếu (ánh sáng, hình ảnh); phản ánh (thực tế); suy ngẫm sâu sắc",
+        "englishGloss": "To throw back light or an image; to show or express; to think deeply",
+        "nuanceNote": "Đi với 'on' khi mang nghĩa 'suy ngẫm về'",
+        "examples": [
+          {
+            "en": "The calm lake reflected the glowing sunset sky.",
+            "vi": "Mặt hồ tĩnh lặng phản chiếu bầu trời hoàng hôn rực rỡ."
+          },
+          {
+            "en": "Take a quiet moment each Sunday to reflect on what you learned.",
+            "vi": "Hãy dành một khoảnh khắc yên tĩnh mỗi Chủ nhật để suy ngẫm về những gì bạn đã học."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "reflect on",
+        "meaning": "Suy ngẫm, chiêm nghiệm về",
+        "example": "She reflected on her progress over the past year."
+      },
+      {
+        "phrase": "reflect well on",
+        "meaning": "Tạo ấn tượng tốt cho",
+        "example": "Thoughtful preparation reflects well on the whole team."
+      }
+    ]
+  },
+  {
+    "word": "rest",
+    "ipaUk": "/rest/",
+    "ipaUs": "/rest/",
+    "cefr": "A1",
+    "topic": "Đời sống",
+    "illustrationKey": "nature",
+    "wordFamily": [
+      "restful (adj)",
+      "restless (adj)",
+      "unrest (n)"
+    ],
+    "synonyms": [
+      "relax",
+      "remainder",
+      "pause",
+      "lean"
+    ],
+    "senses": [
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Sự nghỉ ngơi; phần còn lại",
+        "englishGloss": "A period of relaxing; the remaining part of something",
+        "nuanceNote": "Hai nghĩa danh từ cực kỳ phổ biến, chú ý mạo từ 'the rest'",
+        "examples": [
+          {
+            "en": "You look exhausted—get some rest before dinner.",
+            "vi": "Trông bạn kiệt sức rồi—nghỉ ngơi một chút trước bữa tối đi."
+          },
+          {
+            "en": "We finished half the chapters today and will read the rest tomorrow.",
+            "vi": "Hôm nay chúng tôi đọc xong nửa số chương và sẽ đọc phần còn lại vào ngày mai."
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Nghỉ ngơi; tựa vào, đặt lên; phụ thuộc vào",
+        "englishGloss": "To stop working to recover energy; to lean on; to depend on",
+        "nuanceNote": "Cụm 'rest on' mang nghĩa 'dựa trên / phụ thuộc vào'",
+        "examples": [
+          {
+            "en": "Rest your eyes for a few minutes after staring at screens.",
+            "vi": "Hãy cho mắt nghỉ vài phút sau khi nhìn màn hình lâu."
+          },
+          {
+            "en": "The final decision rests with the committee.",
+            "vi": "Quyết định cuối cùng thuộc về ủy ban."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "get some rest",
+        "meaning": "Nghỉ ngơi một chút",
+        "example": "Try to get some rest on the overnight train."
+      },
+      {
+        "phrase": "for the rest of",
+        "meaning": "Trong suốt phần còn lại của",
+        "example": "We stayed indoors for the rest of the afternoon."
+      },
+      {
+        "phrase": "put one's mind at rest",
+        "meaning": "Làm ai đó yên tâm",
+        "example": "The clear test results put her mind at rest."
+      },
+      {
+        "phrase": "rest assured",
+        "meaning": "Cứ yên tâm rằng",
+        "example": "Rest assured, your saved words stay safely on your device."
+      }
+    ]
+  },
+  {
+    "word": "retain",
+    "ipaUk": "/rɪˈteɪn/",
+    "ipaUs": "/rɪˈteɪn/",
+    "cefr": "B2",
+    "topic": "Học thuật",
+    "illustrationKey": "memory",
+    "wordFamily": [
+      "retention (n)",
+      "retainer (n)",
+      "retentive (adj)"
+    ],
+    "synonyms": [
+      "keep",
+      "remember",
+      "preserve",
+      "hold"
+    ],
+    "senses": [
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Lưu giữ, duy trì; ghi nhớ lâu dài (kiến thức, từ vựng)",
+        "englishGloss": "To continue to keep or hold something, especially in memory",
+        "nuanceNote": "Trang trọng hơn 'keep', là từ khóa cốt lõi về trí nhớ",
+        "examples": [
+          {
+            "en": "Connecting a word with an image and example helps your brain retain it longer.",
+            "vi": "Gắn một từ với hình ảnh và ví dụ giúp não bạn lưu giữ nó lâu hơn."
+          },
+          {
+            "en": "The historic quarter still retains its peaceful old-world charm.",
+            "vi": "Khu phố cổ vẫn giữ nguyên nét duyên dáng yên bình xưa cũ."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "retain information",
+        "meaning": "Ghi nhớ / lưu giữ thông tin",
+        "example": "Short daily reviews help you retain information effortlessly."
+      },
+      {
+        "phrase": "retention rate",
+        "meaning": "Tỷ lệ ghi nhớ / tỷ lệ giữ chân",
+        "example": "Spaced repetition boosts your long-term retention rate."
+      }
+    ]
+  },
+  {
+    "word": "right",
+    "ipaUk": "/raɪt/",
+    "ipaUs": "/raɪt/",
+    "cefr": "A1",
+    "topic": "Giao tiếp",
+    "illustrationKey": "balance",
+    "wordFamily": [
+      "rightly (adv)",
+      "rightful (adj)",
+      "upright (adj)"
+    ],
+    "synonyms": [
+      "correct",
+      "entitlement",
+      "immediately",
+      "proper"
+    ],
+    "senses": [
+      {
+        "pos": "Tính từ",
+        "vietnameseMeaning": "Đúng, chính xác; phù hợp; bên phải",
+        "englishGloss": "True or accurate; suitable; on the opposite side of left",
+        "nuanceNote": "Đa nghĩa cơ bản nhưng dùng ở mọi trình độ",
+        "examples": [
+          {
+            "en": "You chose the right word for that formal email.",
+            "vi": "Bạn đã chọn đúng từ cho email trang trọng đó."
+          },
+          {
+            "en": "Turn right at the next traffic light.",
+            "vi": "Rẽ phải ở đèn giao thông tiếp theo."
+          }
+        ]
+      },
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Quyền lợi, quyền hợp pháp; phía bên phải",
+        "englishGloss": "A moral or legal entitlement; the right-hand side",
+        "nuanceNote": "Ví dụ: human rights (nhân quyền), the right to know",
+        "examples": [
+          {
+            "en": "Every patient has the right to clear medical explanations.",
+            "vi": "Mọi bệnh nhân đều có quyền được giải thích y khoa rõ ràng."
+          },
+          {
+            "en": "Keep to the right when driving on this road.",
+            "vi": "Hãy đi về phía bên phải khi lái xe trên con đường này."
+          }
+        ]
+      },
+      {
+        "pos": "Trạng từ",
+        "vietnameseMeaning": "Ngay lập tức; chính xác ngay tại đó",
+        "englishGloss": "Immediately; directly or exactly",
+        "nuanceNote": "Rất tự nhiên trong hội thoại: right now, right here",
+        "examples": [
+          {
+            "en": "I'll call you back right after the meeting.",
+            "vi": "Tôi sẽ gọi lại cho bạn ngay sau cuộc họp."
+          },
+          {
+            "en": "The café is right across the street from the station.",
+            "vi": "Quán cà phê nằm ngay đối diện nhà ga."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "right away",
+        "meaning": "Ngay lập tức",
+        "example": "Let's fix that typo right away."
+      },
+      {
+        "phrase": "in one's own right",
+        "meaning": "Bằng chính năng lực của mình",
+        "example": "She is an accomplished pianist in her own right."
+      },
+      {
+        "phrase": "serve someone right",
+        "meaning": "Đáng đời ai đó",
+        "example": "It serves him right for ignoring all the warnings."
+      },
+      {
+        "phrase": "all right",
+        "meaning": "Ổn thỏa, được thôi",
+        "example": "Are you feeling all right today?"
+      }
+    ]
+  },
+  {
+    "word": "run",
+    "ipaUk": "/rʌn/",
+    "ipaUs": "/rʌn/",
+    "cefr": "A1",
+    "topic": "Hành động",
+    "illustrationKey": "motion",
+    "wordFamily": [
+      "runner (n)",
+      "running (n/adj)",
+      "runaway (adj/n)",
+      "outrun (v)"
+    ],
+    "synonyms": [
+      "sprint",
+      "operate",
+      "manage",
+      "flow"
+    ],
+    "senses": [
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Chạy (di chuyển nhanh bằng chân)",
+        "englishGloss": "To move quickly on foot, faster than walking",
+        "nuanceNote": "Nghĩa gốc phổ biến nhất",
+        "examples": [
+          {
+            "en": "She runs five kilometers every morning before breakfast.",
+            "vi": "Cô ấy chạy năm kilômét mỗi sáng trước bữa ăn sáng."
+          },
+          {
+            "en": "We had to run to catch the last bus home.",
+            "vi": "Chúng tôi phải chạy để kịp chuyến xe buýt cuối cùng về nhà."
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Điều hành, quản lý (doanh nghiệp, tổ chức, chương trình)",
+        "englishGloss": "To organize, manage, or be in charge of something",
+        "nuanceNote": "Rất hay dùng trong công việc và đời sống",
+        "examples": [
+          {
+            "en": "He has been running a small family clinic for ten years.",
+            "vi": "Anh ấy đã điều hành một phòng khám gia đình nhỏ suốt mười năm."
+          },
+          {
+            "en": "The city runs an excellent public library system.",
+            "vi": "Thành phố vận hành một hệ thống thư viện công cộng rất tốt."
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Vận hành, hoạt động (máy móc, phần mềm, xe cộ)",
+        "englishGloss": "To operate or function properly",
+        "nuanceNote": "Dùng cho thiết bị, ứng dụng, động cơ",
+        "examples": [
+          {
+            "en": "This dictionary app runs smoothly completely offline.",
+            "vi": "Ứng dụng từ điển này chạy mượt mà hoàn toàn ngoại tuyến."
+          },
+          {
+            "en": "Leave the engine running for a minute to warm up.",
+            "vi": "Hãy để động cơ chạy một phút cho nóng máy."
+          }
+        ]
+      },
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Cuộc chạy bộ; chuỗi liên tiếp",
+        "englishGloss": "An act of running; a continuous sequence of events",
+        "nuanceNote": "Thường đi với 'go for a run' hoặc 'a good run'",
+        "examples": [
+          {
+            "en": "I feel much clearer after a short run in the park.",
+            "vi": "Tôi thấy đầu óc minh mẫn hơn nhiều sau một vòng chạy ngắn trong công viên."
+          },
+          {
+            "en": "The team enjoyed a remarkable run of ten wins.",
+            "vi": "Đội bóng đã có chuỗi mười trận thắng ấn tượng."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "run out of (something)",
+        "meaning": "Hết sạch, cạn kiệt thứ gì đó",
+        "example": "We ran out of coffee this morning."
+      },
+      {
+        "phrase": "run into (someone)",
+        "meaning": "Tình cờ gặp ai đó; đâm phải",
+        "example": "I ran into an old university friend at the market."
+      },
+      {
+        "phrase": "in the long run",
+        "meaning": "Về lâu dài",
+        "example": "Learning vocabulary in context pays off in the long run."
+      },
+      {
+        "phrase": "run a risk",
+        "meaning": "Chấp nhận rủi ro, mạo hiểm",
+        "example": "You run a risk of forgetting words if you never review them."
+      }
+    ]
+  },
+  {
+    "word": "scale",
+    "ipaUk": "/skeɪl/",
+    "ipaUs": "/skeɪl/",
+    "cefr": "B1",
+    "topic": "Công việc",
+    "illustrationKey": "balance",
+    "wordFamily": [
+      "scalable (adj)",
+      "upscale (adj)",
+      "downscale (v)"
+    ],
+    "synonyms": [
+      "size",
+      "scope",
+      "balance",
+      "climb"
+    ],
+    "senses": [
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Quy mô, phạm vi; thang đo, tỷ lệ bản đồ",
+        "englishGloss": "The size or extent of something; a system of measurement or ratio",
+        "nuanceNote": "Rất hay dùng trong kinh doanh, khoa học và IELTS",
+        "examples": [
+          {
+            "en": "On a scale of one to ten, how well do you remember this word?",
+            "vi": "Trên thang điểm từ một đến mười, bạn nhớ từ này tốt đến mức nào?"
+          },
+          {
+            "en": "The project expanded on a much larger scale than planned.",
+            "vi": "Dự án mở rộng ở quy mô lớn hơn nhiều so với dự kiến."
+          }
+        ]
+      },
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Cái cân; vảy (cá, rắn); âm giai (âm nhạc)",
+        "englishGloss": "A device for weighing; thin overlapping plates on fish; a musical sequence",
+        "nuanceNote": "Ba nghĩa chuyên biệt dễ gặp khi đọc",
+        "examples": [
+          {
+            "en": "Use a kitchen scale to measure the flour accurately.",
+            "vi": "Hãy dùng cân nhà bếp để đong bột cho chính xác."
+          },
+          {
+            "en": "The silver scales of the fish shimmered in the sunlight.",
+            "vi": "Lớp vảy bạc của con cá lấp lánh dưới ánh nắng."
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Mở rộng quy mô; leo lên (vách núi, tường cao)",
+        "englishGloss": "To grow or adjust in size; to climb something steep",
+        "nuanceNote": "Cụm 'scale up' / 'scale back' rất phổ biến",
+        "examples": [
+          {
+            "en": "The database design can easily scale to fifty thousand words.",
+            "vi": "Thiết kế cơ sở dữ liệu có thể dễ dàng mở rộng lên năm mươi nghìn từ."
+          },
+          {
+            "en": "Experienced climbers scaled the rocky cliff before noon.",
+            "vi": "Những người leo núi giàu kinh nghiệm đã chinh phục vách đá trước buổi trưa."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "on a large scale",
+        "meaning": "Trên quy mô lớn",
+        "example": "Solar power is now produced on a large scale."
+      },
+      {
+        "phrase": "tip the scales",
+        "meaning": "Làm nghiêng cán cân, quyết định kết quả",
+        "example": "Offline speed tipped the scales in favor of this design."
+      },
+      {
+        "phrase": "scale back",
+        "meaning": "Thu hẹp quy mô, cắt giảm",
+        "example": "They had to scale back expenses during the slow season."
+      },
+      {
+        "phrase": "pay scale",
+        "meaning": "Thang bảng lương",
+        "example": "Salaries are determined by a transparent pay scale."
+      }
+    ]
+  },
+  {
+    "word": "sense",
+    "ipaUk": "/sens/",
+    "ipaUs": "/sens/",
+    "cefr": "A2",
+    "topic": "Cảm xúc",
+    "illustrationKey": "mind",
+    "wordFamily": [
+      "sensible (adj)",
+      "sensitive (adj)",
+      "sensation (n)",
+      "nonsense (n)"
+    ],
+    "synonyms": [
+      "feeling",
+      "meaning",
+      "logic",
+      "detect"
+    ],
+    "senses": [
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Giác quan; cảm giác, ý thức; lẽ phải",
+        "englishGloss": "One of the physical faculties; a feeling or awareness; good judgment",
+        "nuanceNote": "Cẩn thận phân biệt 'sensible' (hợp lý) và 'sensitive' (nhạy cảm)",
+        "examples": [
+          {
+            "en": "Dogs have an extraordinary sense of smell.",
+            "vi": "Chó có khứu giác phi thường."
+          },
+          {
+            "en": "Completing a daily review gives a real sense of achievement.",
+            "vi": "Hoàn thành bài ôn hằng ngày mang lại cảm giác thành tựu thực sự."
+          }
+        ]
+      },
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Nét nghĩa (của một từ)",
+        "englishGloss": "A particular meaning of a word or expression",
+        "nuanceNote": "Rất hay dùng khi học từ điển",
+        "examples": [
+          {
+            "en": "The word 'spring' is used in a figurative sense here.",
+            "vi": "Từ 'spring' được dùng theo nghĩa bóng ở đây."
+          },
+          {
+            "en": "In a broad sense, language shapes how we organize ideas.",
+            "vi": "Theo nghĩa rộng, ngôn ngữ định hình cách chúng ta sắp xếp ý tưởng."
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Cảm nhận được, linh cảm thấy",
+        "englishGloss": "To become aware of something intuitively without being told",
+        "nuanceNote": "Sắc thái tinh tế hơn 'feel'",
+        "examples": [
+          {
+            "en": "I could sense her hesitation even over the phone.",
+            "vi": "Tôi có thể cảm nhận được sự do dự của cô ấy ngay cả qua điện thoại."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "make sense",
+        "meaning": "Có lý, dễ hiểu",
+        "example": "Everything makes sense once you see the example sentence."
+      },
+      {
+        "phrase": "common sense",
+        "meaning": "Lẽ thường, sự hiểu biết thông thường",
+        "example": "Using common sense prevents many simple mistakes."
+      },
+      {
+        "phrase": "a sense of humor",
+        "meaning": "Khiếu hài hước",
+        "example": "A good sense of humor makes conversations enjoyable."
+      },
+      {
+        "phrase": "in a sense",
+        "meaning": "Theo một nghĩa nào đó",
+        "example": "In a sense, every dictionary is a map of culture."
+      }
+    ]
+  },
+  {
+    "word": "serve",
+    "ipaUk": "/sɜːv/",
+    "ipaUs": "/sɜːrv/",
+    "cefr": "A2",
+    "topic": "Đời sống",
+    "illustrationKey": "structure",
+    "wordFamily": [
+      "service (n)",
+      "server (n)",
+      "servant (n)",
+      "serving (n)"
+    ],
+    "synonyms": [
+      "assist",
+      "provide",
+      "function",
+      "deliver"
+    ],
+    "senses": [
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Phục vụ (đồ ăn, khách hàng); cống hiến, làm nhiệm vụ",
+        "englishGloss": "To provide food, drinks, or assistance; to perform duties for a community",
+        "nuanceNote": "Nghĩa phổ biến trong dịch vụ và cộng đồng",
+        "examples": [
+          {
+            "en": "Breakfast is served from 6:30 to 9:30 a.m.",
+            "vi": "Bữa sáng được phục vụ từ 6:30 đến 9:30 sáng."
+          },
+          {
+            "en": "She has served the local community as a physician for twenty years.",
+            "vi": "Bà đã phục vụ cộng đồng địa phương với tư cách bác sĩ suốt hai mươi năm."
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Đáp ứng (mục đích), đóng vai trò là",
+        "englishGloss": "To be useful for a particular purpose or function as",
+        "nuanceNote": "Thường đi với 'serve as' hoặc 'serve a purpose'",
+        "examples": [
+          {
+            "en": "Visual cues serve as strong anchors for long-term memory.",
+            "vi": "Gợi ý hình ảnh đóng vai trò là điểm neo mạnh mẽ cho trí nhớ dài hạn."
+          },
+          {
+            "en": "Does this extra step really serve any useful purpose?",
+            "vi": "Bước thêm này có thực sự phục vụ mục đích hữu ích nào không?"
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "serve as",
+        "meaning": "Đóng vai trò như là",
+        "example": "This table serves as both a desk and a dining area."
+      },
+      {
+        "phrase": "serve a purpose",
+        "meaning": "Đáp ứng một mục đích",
+        "example": "Every feature in the app serves a clear purpose."
+      },
+      {
+        "phrase": "first come, first served",
+        "meaning": "Đến trước phục vụ trước",
+        "example": "Seats are allocated on a first come, first served basis."
+      }
+    ]
+  },
+  {
+    "word": "set",
+    "ipaUk": "/set/",
+    "ipaUs": "/set/",
+    "cefr": "A2",
+    "topic": "Đời sống",
+    "illustrationKey": "structure",
+    "wordFamily": [
+      "setting (n)",
+      "setup (n)",
+      "reset (v)",
+      "upset (adj/v)"
+    ],
+    "synonyms": [
+      "place",
+      "establish",
+      "adjust",
+      "collection"
+    ],
+    "senses": [
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Đặt, để; thiết lập, cài đặt",
+        "englishGloss": "To put something in a particular place or adjust controls",
+        "nuanceNote": "Dùng cho cả vật lý và cài đặt thiết bị",
+        "examples": [
+          {
+            "en": "Don't forget to set your alarm for 6 a.m.",
+            "vi": "Đừng quên đặt báo thức lúc 6 giờ sáng nhé."
+          },
+          {
+            "en": "She set the tray of hot tea gently on the table.",
+            "vi": "Cô ấy nhẹ nhàng đặt khay trà nóng lên bàn."
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Lặn (mặt trời, mặt trăng); đông cứng lại",
+        "englishGloss": "To go down below the horizon; to become firm or hard",
+        "nuanceNote": "Nghĩa tự nhiên rất thông dụng",
+        "examples": [
+          {
+            "en": "The sun sets early during the winter months.",
+            "vi": "Mặt trời lặn sớm trong những tháng mùa đông."
+          },
+          {
+            "en": "Wait until the glue sets completely before moving it.",
+            "vi": "Hãy đợi keo khô cứng hoàn toàn trước khi di chuyển nó."
+          }
+        ]
+      },
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Bộ, tập hợp (đồ vật, quy tắc, bài tập)",
+        "englishGloss": "A group of similar things that belong together",
+        "nuanceNote": "Rất hay đi với 'a set of...'",
+        "examples": [
+          {
+            "en": "He bought a complete set of kitchen knives.",
+            "vi": "Anh ấy mua một bộ dao nhà bếp đầy đủ."
+          },
+          {
+            "en": "Every language has its own set of idioms.",
+            "vi": "Mỗi ngôn ngữ đều có hệ thống thành ngữ riêng."
+          }
+        ]
+      },
+      {
+        "pos": "Tính từ",
+        "vietnameseMeaning": "Cố định, đã định sẵn; sẵn sàng",
+        "englishGloss": "Fixed in advance; ready to begin",
+        "nuanceNote": "Dùng trong 'all set' (sẵn sàng hết rồi)",
+        "examples": [
+          {
+            "en": "We are all set for the weekend trip.",
+            "vi": "Chúng tôi đã sẵn sàng hết cho chuyến đi cuối tuần."
+          },
+          {
+            "en": "The restaurant offers a set menu for lunch.",
+            "vi": "Nhà hàng phục vụ thực đơn cố định cho bữa trưa."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "set up",
+        "meaning": "Thành lập, thiết lập, cài đặt",
+        "example": "Let's set up a daily reminder to review flashcards."
+      },
+      {
+        "phrase": "set off",
+        "meaning": "Khởi hành; kích hoạt (chuông báo)",
+        "example": "We set off at dawn to avoid heavy traffic."
+      },
+      {
+        "phrase": "set a goal",
+        "meaning": "Đặt mục tiêu",
+        "example": "Set a realistic goal of learning ten words a day."
+      },
+      {
+        "phrase": "set an example",
+        "meaning": "Làm gương",
+        "example": "Good leaders set an example through their actions."
+      }
+    ]
+  },
+  {
+    "word": "sharp",
+    "ipaUk": "/ʃɑːp/",
+    "ipaUs": "/ʃɑːrp/",
+    "cefr": "B1",
+    "topic": "Đời sống",
+    "illustrationKey": "spark",
+    "wordFamily": [
+      "sharpen (v)",
+      "sharply (adv)",
+      "sharpness (n)"
+    ],
+    "synonyms": [
+      "keen",
+      "acute",
+      "sudden",
+      "punctual"
+    ],
+    "senses": [
+      {
+        "pos": "Tính từ",
+        "vietnameseMeaning": "Sắc bén (dao, kéo); nhọn; đau nhói",
+        "englishGloss": "Having a fine cutting edge or point; sudden and intense (pain)",
+        "nuanceNote": "Cũng dùng mô tả cơn đau nhói trong đời sống",
+        "examples": [
+          {
+            "en": "A sharp knife is actually safer to cook with than a dull one.",
+            "vi": "Một con dao sắc thực ra an toàn hơn khi nấu ăn so với dao cùn."
+          },
+          {
+            "en": "He felt a sharp pain in his lower back after lifting the box.",
+            "vi": "Anh ấy cảm thấy một cơn đau nhói ở lưng dưới sau khi nhấc chiếc hộp."
+          }
+        ]
+      },
+      {
+        "pos": "Tính từ",
+        "vietnameseMeaning": "Nhạy bén, thông minh; đột ngột, rõ rệt (tăng/giảm)",
+        "englishGloss": "Quick to notice or understand; sudden and significant in change",
+        "nuanceNote": "Rất hay dùng trong biểu đồ, báo cáo và khen ngợi tư duy",
+        "examples": [
+          {
+            "en": "She has a sharp mind and spots details others miss.",
+            "vi": "Cô ấy có tư duy nhạy bén và phát hiện những chi tiết người khác bỏ sót."
+          },
+          {
+            "en": "There was a sharp drop in temperature overnight.",
+            "vi": "Nhiệt độ đã giảm mạnh đột ngột qua đêm."
+          }
+        ]
+      },
+      {
+        "pos": "Trạng từ",
+        "vietnameseMeaning": "Đúng giờ (không trễ một phút)",
+        "englishGloss": "Exactly at the stated time",
+        "nuanceNote": "Đứng ngay sau mốc giờ: at 8 a.m. sharp",
+        "examples": [
+          {
+            "en": "The train departs at 7:00 a.m. sharp.",
+            "vi": "Chuyến tàu khởi hành đúng 7:00 sáng."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "sharp contrast",
+        "meaning": "Sự tương phản rõ rệt",
+        "example": "The calm village stands in sharp contrast to the busy city."
+      },
+      {
+        "phrase": "keep one's mind sharp",
+        "meaning": "Giữ đầu óc minh mẫn, nhạy bén",
+        "example": "Learning a new language helps keep your mind sharp."
+      },
+      {
+        "phrase": "sharp rise / drop",
+        "meaning": "Sự tăng / giảm đột ngột",
+        "example": "Analysts reported a sharp rise in mobile learning."
+      }
+    ]
+  },
+  {
+    "word": "shift",
+    "ipaUk": "/ʃɪft/",
+    "ipaUs": "/ʃɪft/",
+    "cefr": "B1",
+    "topic": "Công việc",
+    "illustrationKey": "motion",
+    "wordFamily": [
+      "shifting (adj)",
+      "makeshift (adj)"
+    ],
+    "synonyms": [
+      "change",
+      "move",
+      "transfer",
+      "work period"
+    ],
+    "senses": [
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Chuyển dịch, thay đổi (hướng, trọng tâm, quan điểm)",
+        "englishGloss": "To move or change position, focus, or direction",
+        "nuanceNote": "Rất hữu ích khi nói về thay đổi xu hướng hoặc sự tập trung",
+        "examples": [
+          {
+            "en": "Let's shift our focus from memorizing lists to reading in context.",
+            "vi": "Hãy chuyển trọng tâm từ học thuộc danh sách sang đọc theo ngữ cảnh."
+          },
+          {
+            "en": "The wind shifted suddenly toward the north.",
+            "vi": "Gió đột ngột chuyển hướng về phía bắc."
+          }
+        ]
+      },
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Ca làm việc; sự chuyển biến",
+        "englishGloss": "A scheduled period of work; a notable change in approach or trend",
+        "nuanceNote": "Ví dụ: night shift (ca đêm), paradigm shift (bước ngoặt tư duy)",
+        "examples": [
+          {
+            "en": "Nurses often rotate between day shifts and night shifts.",
+            "vi": "Điều dưỡng thường luân phiên giữa ca ngày và ca đêm."
+          },
+          {
+            "en": "There has been a major shift toward mobile offline tools.",
+            "vi": "Đã có một sự chuyển dịch lớn hướng tới các công cụ di động ngoại tuyến."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "night shift",
+        "meaning": "Ca làm việc ban đêm",
+        "example": "He works the night shift twice a week."
+      },
+      {
+        "phrase": "shift gears",
+        "meaning": "Chuyển số (xe); thay đổi cách tiếp cận hoặc nhịp độ",
+        "example": "After lunch, we shifted gears and practiced listening."
+      },
+      {
+        "phrase": "shift responsibility",
+        "meaning": "Đùn đẩy trách nhiệm",
+        "example": "Good teammates never shift responsibility onto others."
+      }
+    ]
+  },
+  {
+    "word": "sound",
+    "ipaUk": "/saʊnd/",
+    "ipaUs": "/saʊnd/",
+    "cefr": "A1",
+    "topic": "Giao tiếp",
+    "illustrationKey": "audio",
+    "wordFamily": [
+      "soundly (adv)",
+      "soundtrack (n)",
+      "resound (v)"
+    ],
+    "synonyms": [
+      "noise",
+      "seem",
+      "solid",
+      "healthy"
+    ],
+    "senses": [
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Âm thanh, tiếng động",
+        "englishGloss": "Vibrations that travel through the air and can be heard",
+        "nuanceNote": "Nghĩa cơ bản nhất",
+        "examples": [
+          {
+            "en": "The sound of gentle rain helps many people fall asleep.",
+            "vi": "Âm thanh của cơn mưa nhẹ giúp nhiều người dễ ngủ."
+          },
+          {
+            "en": "Listen carefully to the vowel sound in both UK and US accents.",
+            "vi": "Hãy nghe kỹ âm nguyên âm ở cả giọng Anh và giọng Mỹ."
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Nghe có vẻ như; phát ra tiếng",
+        "englishGloss": "To seem or give an impression when heard or described",
+        "nuanceNote": "Động từ nối (linking verb), theo sau bởi tính từ",
+        "examples": [
+          {
+            "en": "That sounds like a practical plan.",
+            "vi": "Nghe có vẻ là một kế hoạch rất thực tế đấy."
+          },
+          {
+            "en": "Your pronunciation sounds much more natural now.",
+            "vi": "Cách phát âm của bạn giờ nghe tự nhiên hơn nhiều rồi."
+          }
+        ]
+      },
+      {
+        "pos": "Tính từ",
+        "vietnameseMeaning": "Vững chắc, hợp lý, đáng tin cậy; ngon giấc (giấc ngủ)",
+        "englishGloss": "Based on good judgment; deep and undisturbed (sleep)",
+        "nuanceNote": "Nghĩa nâng cao rất hay gặp ở trình độ B2–C1",
+        "examples": [
+          {
+            "en": "She offered sound advice backed by years of experience.",
+            "vi": "Cô ấy đưa ra lời khuyên xác đáng dựa trên nhiều năm kinh nghiệm."
+          },
+          {
+            "en": "The baby is fast asleep, enjoying a sound nap.",
+            "vi": "Em bé đang ngủ say, tận hưởng một giấc ngủ trưa ngon lành."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "safe and sound",
+        "meaning": "Bình an vô sự",
+        "example": "We arrived home safe and sound before the storm."
+      },
+      {
+        "phrase": "sound advice",
+        "meaning": "Lời khuyên sáng suốt, đáng tin",
+        "example": "My mentor always gives me sound advice."
+      },
+      {
+        "phrase": "sound asleep",
+        "meaning": "Ngủ say giấc",
+        "example": "By 10 p.m., everyone in the house was sound asleep."
+      }
+    ]
+  },
+  {
+    "word": "spare",
+    "ipaUk": "/speə(r)/",
+    "ipaUs": "/sper/",
+    "cefr": "B1",
+    "topic": "Đời sống",
+    "illustrationKey": "time",
+    "wordFamily": [
+      "sparingly (adv)",
+      "unsparing (adj)"
+    ],
+    "synonyms": [
+      "extra",
+      "free",
+      "save",
+      "forgive"
+    ],
+    "senses": [
+      {
+        "pos": "Tính từ",
+        "vietnameseMeaning": "Dự phòng, dư ra; rảnh rỗi (thời gian)",
+        "englishGloss": "Available as an extra; not currently in use",
+        "nuanceNote": "Ví dụ: spare tire, spare key, spare time",
+        "examples": [
+          {
+            "en": "Always keep a spare key in a safe place.",
+            "vi": "Luôn cất một chiếc chìa khóa dự phòng ở nơi an toàn."
+          },
+          {
+            "en": "In his spare time, he enjoys reading history and gardening.",
+            "vi": "Trong thời gian rảnh, anh ấy thích đọc lịch sử và làm vườn."
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Dành ra được (thời gian, tiền bạc); tha cho, tránh cho ai khỏi điều gì",
+        "englishGloss": "To give time or money without inconvenience; to protect someone from trouble",
+        "nuanceNote": "Câu nhờ vả rất lịch sự: 'Can you spare a minute?'",
+        "examples": [
+          {
+            "en": "Could you spare five minutes to review this note?",
+            "vi": "Bạn có thể dành năm phút xem qua ghi chú này không?"
+          },
+          {
+            "en": "Spare yourself the stress and plan ahead.",
+            "vi": "Hãy tự tránh cho mình căng thẳng bằng cách lên kế hoạch trước."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "spare time",
+        "meaning": "Thời gian rảnh rỗi",
+        "example": "Reviewing flashcards in your spare time adds up fast."
+      },
+      {
+        "phrase": "spare no effort",
+        "meaning": "Không tiếc công sức",
+        "example": "They spared no effort to make the guests feel welcome."
+      },
+      {
+        "phrase": "with time to spare",
+        "meaning": "Còn dư thời gian",
+        "example": "We reached the airport with an hour to spare."
+      }
+    ]
+  },
+  {
+    "word": "spot",
+    "ipaUk": "/spɒt/",
+    "ipaUs": "/spɑːt/",
+    "cefr": "B1",
+    "topic": "Đời sống",
+    "illustrationKey": "compass",
+    "wordFamily": [
+      "spotless (adj)",
+      "spotlight (n)",
+      "spotted (adj)"
+    ],
+    "synonyms": [
+      "place",
+      "mark",
+      "notice",
+      "detect"
+    ],
+    "senses": [
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Địa điểm, vị trí; vết đốm, chấm tròn",
+        "englishGloss": "A particular place; a small round mark or stain",
+        "nuanceNote": "Dùng rất tự nhiên khi chỉ địa điểm đẹp hoặc vết bẩn",
+        "examples": [
+          {
+            "en": "We found a shady spot under a big banyan tree.",
+            "vi": "Chúng tôi tìm thấy một chỗ râm mát dưới gốc cây đa lớn."
+          },
+          {
+            "en": "There is a small ink spot on your sleeve.",
+            "vi": "Có một vết mực nhỏ trên tay áo của bạn."
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Phát hiện ra, nhận ra (giữa đám đông hoặc chi tiết nhỏ)",
+        "englishGloss": "To suddenly notice or recognize someone or something",
+        "nuanceNote": "Sắc thái nhanh nhạy hơn 'see'",
+        "examples": [
+          {
+            "en": "Can you spot the difference between these two sentences?",
+            "vi": "Bạn có nhận ra điểm khác biệt giữa hai câu này không?"
+          },
+          {
+            "en": "I spotted her immediately in the crowded terminal.",
+            "vi": "Tôi nhận ra cô ấy ngay lập tức giữa nhà ga đông đúc."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "on the spot",
+        "meaning": "Ngay tại chỗ, ngay lập tức",
+        "example": "He answered the tough question right on the spot."
+      },
+      {
+        "phrase": "a soft spot for",
+        "meaning": "Có tình cảm đặc biệt, yếu lòng với",
+        "example": "She has a soft spot for stray kittens."
+      },
+      {
+        "phrase": "hit the spot",
+        "meaning": "Vừa đúng ý, cực kỳ đã (đồ ăn/thức uống)",
+        "example": "A cold lemonade really hits the spot on a hot day."
+      }
+    ]
+  },
+  {
+    "word": "spring",
+    "ipaUk": "/sprɪŋ/",
+    "ipaUs": "/sprɪŋ/",
+    "cefr": "A2",
+    "topic": "Tự nhiên",
+    "illustrationKey": "nature",
+    "wordFamily": [
+      "springtime (n)",
+      "springy (adj)",
+      "offspring (n)"
+    ],
+    "synonyms": [
+      "leap",
+      "coil",
+      "fountain",
+      "bloom"
+    ],
+    "senses": [
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Mùa xuân",
+        "englishGloss": "The season between winter and summer when plants begin to grow",
+        "nuanceNote": "Một trong bốn mùa",
+        "examples": [
+          {
+            "en": "Cherry blossoms bloom across the hills in spring.",
+            "vi": "Hoa anh đào nở khắp các ngọn đồi vào mùa xuân."
+          },
+          {
+            "en": "Spring brings mild breezes and fresh green leaves.",
+            "vi": "Mùa xuân mang theo những làn gió dịu nhẹ và lá xanh tươi mới."
+          }
+        ]
+      },
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Lò xo; dòng suối nước ngầm tự nhiên",
+        "englishGloss": "A coiled piece of metal that bounces back; a natural flow of underground water",
+        "nuanceNote": "Hai nghĩa danh từ rất dễ nhầm khi đọc báo/tài liệu",
+        "examples": [
+          {
+            "en": "The village gets its drinking water from a mountain spring.",
+            "vi": "Ngôi làng lấy nước uống từ một con suối trên núi."
+          },
+          {
+            "en": "An old mattress loses support when its springs wear out.",
+            "vi": "Một chiếc nệm cũ mất độ nâng đỡ khi lò xo bị giãn."
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Bật nhảy lên, nảy ra đột ngột; bắt nguồn từ",
+        "englishGloss": "To jump or move suddenly; to originate from",
+        "nuanceNote": "Quá khứ: sprang, phân từ: sprung",
+        "examples": [
+          {
+            "en": "The cat sprang onto the windowsill in one smooth motion.",
+            "vi": "Con mèo bật nhảy lên bậu cửa sổ chỉ trong một động tác mượt mà."
+          },
+          {
+            "en": "Many great ideas spring from everyday curiosity.",
+            "vi": "Nhiều ý tưởng tuyệt vời bắt nguồn từ sự tò mò hằng ngày."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "spring to mind",
+        "meaning": "Lập tức nảy ra trong đầu",
+        "example": "What is the first word that springs to mind?"
+      },
+      {
+        "phrase": "spring into action",
+        "meaning": "Lập tức bắt tay vào hành động",
+        "example": "The rescue team sprang into action immediately."
+      },
+      {
+        "phrase": "hot spring",
+        "meaning": "Suối nước nóng",
+        "example": "Soaking in a natural hot spring is deeply relaxing."
+      },
+      {
+        "phrase": "spring cleaning",
+        "meaning": "Tổng vệ sinh nhà cửa dịp xuân",
+        "example": "We spent Saturday doing a thorough spring cleaning."
+      }
+    ]
+  },
+  {
+    "word": "stand",
+    "ipaUk": "/stænd/",
+    "ipaUs": "/stænd/",
+    "cefr": "A1",
+    "topic": "Hành động",
+    "illustrationKey": "structure",
+    "wordFamily": [
+      "standing (n/adj)",
+      "understand (v)",
+      "outstanding (adj)",
+      "withstand (v)"
+    ],
+    "synonyms": [
+      "rise",
+      "tolerate",
+      "booth",
+      "position"
+    ],
+    "senses": [
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Đứng; tọa lạc tại",
+        "englishGloss": "To be upright on your feet; to be located in a place",
+        "nuanceNote": "Quá khứ: stood",
+        "examples": [
+          {
+            "en": "An ancient temple stands on top of the hill.",
+            "vi": "Một ngôi chùa cổ tọa lạc trên đỉnh đồi."
+          },
+          {
+            "en": "Please stand back from the platform edge.",
+            "vi": "Vui lòng đứng lùi lại khỏi mép sân ga."
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Chịu đựng được (thường dùng ở thể phủ định)",
+        "englishGloss": "To tolerate or accept something unpleasant",
+        "nuanceNote": "Cấu trúc: can't stand + N / V-ing",
+        "examples": [
+          {
+            "en": "I can't stand waiting in long lines in the summer heat.",
+            "vi": "Tôi không chịu nổi việc xếp hàng dài giữa trời nắng mùa hè."
+          }
+        ]
+      },
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Quầy hàng, gian hàng; lập trường; giá đỡ",
+        "englishGloss": "A small stall or booth; a firm opinion; a supporting frame",
+        "nuanceNote": "Ví dụ: phone stand, fruit stand, take a stand",
+        "examples": [
+          {
+            "en": "We stopped at a roadside stand to buy fresh coconuts.",
+            "vi": "Chúng tôi ghé một quầy ven đường mua dừa tươi."
+          },
+          {
+            "en": "She took a firm stand against misinformation.",
+            "vi": "Cô ấy giữ lập trường kiên quyết chống lại tin giả."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "stand out",
+        "meaning": "Nổi bật hơn hẳn",
+        "example": "Clear examples make this dictionary stand out."
+      },
+      {
+        "phrase": "stand for",
+        "meaning": "Viết tắt của; đại diện cho",
+        "example": "What does 'IPA' stand for?"
+      },
+      {
+        "phrase": "stand by",
+        "meaning": "Ủng hộ ai; ở trạng thái chờ sẵn",
+        "example": "True friends stand by you during hard times."
+      },
+      {
+        "phrase": "stand a chance",
+        "meaning": "Có cơ hội thành công",
+        "example": "With steady practice, you stand a great chance of fluency."
+      }
+    ]
+  },
+  {
+    "word": "state",
+    "ipaUk": "/steɪt/",
+    "ipaUs": "/steɪt/",
+    "cefr": "A2",
+    "topic": "Xã hội",
+    "illustrationKey": "structure",
+    "wordFamily": [
+      "statement (n)",
+      "status (n)",
+      "understate (v)",
+      "overstate (v)"
+    ],
+    "synonyms": [
+      "condition",
+      "nation",
+      "declare",
+      "express"
+    ],
+    "senses": [
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Trạng thái, tình trạng; tiểu bang, nhà nước",
+        "englishGloss": "The condition of something at a particular time; a nation or political region",
+        "nuanceNote": "Rất hay gặp trong y tế, kỹ thuật và thời sự",
+        "examples": [
+          {
+            "en": "Good sleep keeps your mind in a calm, alert state.",
+            "vi": "Giấc ngủ ngon giữ cho tâm trí bạn ở trạng thái bình tĩnh và minh mẫn."
+          },
+          {
+            "en": "California is the most populous state in the United States.",
+            "vi": "California là tiểu bang đông dân nhất tại Hoa Kỳ."
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Tuyên bố, trình bày rõ ràng, nêu rõ",
+        "englishGloss": "To express facts or opinions clearly in speech or writing",
+        "nuanceNote": "Trang trọng hơn 'say'",
+        "examples": [
+          {
+            "en": "Please state your full name and date of birth clearly.",
+            "vi": "Vui lòng nêu rõ họ tên đầy đủ và ngày sinh của bạn."
+          },
+          {
+            "en": "The report states that regular testing improves recall by over 50%.",
+            "vi": "Báo cáo nêu rõ việc tự kiểm tra thường xuyên cải thiện khả năng nhớ lại hơn 50%."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "state of mind",
+        "meaning": "Trạng thái tinh thần",
+        "example": "Music can quickly lift your state of mind."
+      },
+      {
+        "phrase": "state-of-the-art",
+        "meaning": "Hiện đại bậc nhất",
+        "example": "The hospital installed state-of-the-art imaging equipment."
+      },
+      {
+        "phrase": "state clearly",
+        "meaning": "Nêu rõ ràng",
+        "example": "Always state your expectations clearly from the start."
+      }
+    ]
+  },
+  {
+    "word": "stick",
+    "ipaUk": "/stɪk/",
+    "ipaUs": "/stɪk/",
+    "cefr": "B1",
+    "topic": "Hành động",
+    "illustrationKey": "memory",
+    "wordFamily": [
+      "sticky (adj)",
+      "sticker (n)",
+      "chopstick (n)"
+    ],
+    "synonyms": [
+      "branch",
+      "adhere",
+      "persist",
+      "attach"
+    ],
+    "senses": [
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Cành cây khô, cây gậy nhỏ, thanh",
+        "englishGloss": "A thin piece of wood or something shaped like it",
+        "nuanceNote": "Ví dụ: walking stick, cinnamon stick",
+        "examples": [
+          {
+            "en": "The hikers used wooden sticks for balance on the muddy trail.",
+            "vi": "Những người đi bộ đường dài dùng gậy gỗ để giữ thăng bằng trên đường bùn."
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Dán vào, dính chặt; bám sâu vào trí nhớ; mắc kẹt",
+        "englishGloss": "To attach with glue; to remain firmly in memory; to become unable to move",
+        "nuanceNote": "Quá khứ: stuck. Rất hay dùng khi nói về việc nhớ từ vựng!",
+        "examples": [
+          {
+            "en": "Words stick much better when you connect them to a vivid story.",
+            "vi": "Từ vựng bám vào trí nhớ tốt hơn nhiều khi bạn gắn chúng với một câu chuyện sinh động."
+          },
+          {
+            "en": "We got stuck in traffic for forty minutes.",
+            "vi": "Chúng tôi bị kẹt xe suốt bốn mươi phút."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "stick to",
+        "meaning": "Kiên trì tuân theo (kế hoạch, thói quen)",
+        "example": "Stick to your 10-minute daily review habit."
+      },
+      {
+        "phrase": "stick with",
+        "meaning": "Tiếp tục gắn bó với",
+        "example": "Stick with it—fluency comes from small daily steps."
+      },
+      {
+        "phrase": "stick out",
+        "meaning": "Nhô ra; nổi bật",
+        "example": "Don't stick your arm out of the bus window."
+      }
+    ]
+  },
+  {
+    "word": "strike",
+    "ipaUk": "/straɪk/",
+    "ipaUs": "/straɪk/",
+    "cefr": "B1",
+    "topic": "Hành động",
+    "illustrationKey": "spark",
+    "wordFamily": [
+      "striking (adj)",
+      "striker (n)"
+    ],
+    "synonyms": [
+      "hit",
+      "impress",
+      "walkout",
+      "discover"
+    ],
+    "senses": [
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Đánh, đập, giáng xuống; chợt nảy ra (ý nghĩ); gây ấn tượng",
+        "englishGloss": "To hit forcefully; to occur suddenly to someone's mind; to create an impression",
+        "nuanceNote": "Quá khứ: struck",
+        "examples": [
+          {
+            "en": "A brilliant idea suddenly struck me while I was taking a shower.",
+            "vi": "Một ý tưởng tuyệt vời chợt lóe lên trong đầu tôi khi đang tắm."
+          },
+          {
+            "en": "What struck me most was the warmth of the local people.",
+            "vi": "Điều gây ấn tượng với tôi nhất là sự nồng hậu của người dân địa phương."
+          }
+        ]
+      },
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Cuộc đình công; cú đánh, đòn tấn công",
+        "englishGloss": "A refusal to work as a protest; a sudden hit or attack",
+        "nuanceNote": "Cụm 'go on strike' (đình công)",
+        "examples": [
+          {
+            "en": "Transit workers went on strike for better safety conditions.",
+            "vi": "Công nhân giao thông đình công để đòi điều kiện an toàn tốt hơn."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "strike a balance",
+        "meaning": "Đạt được sự cân bằng",
+        "example": "Try to strike a balance between work and rest."
+      },
+      {
+        "phrase": "strike up a conversation",
+        "meaning": "Bắt chuyện một cách tự nhiên",
+        "example": "It's easy to strike up a conversation about food in Vietnam."
+      },
+      {
+        "phrase": "strike a chord",
+        "meaning": "Chạm đúng cảm xúc, tạo sự đồng cảm",
+        "example": "Her honest speech struck a chord with everyone."
+      }
+    ]
+  },
+  {
+    "word": "subtle",
+    "ipaUk": "/ˈsʌtl/",
+    "ipaUs": "/ˈsʌtl/",
+    "cefr": "B2",
+    "topic": "Giao tiếp",
+    "illustrationKey": "art",
+    "wordFamily": [
+      "subtly (adv)",
+      "subtlety (n)"
+    ],
+    "synonyms": [
+      "delicate",
+      "nuanced",
+      "understated",
+      "slight"
+    ],
+    "senses": [
+      {
+        "pos": "Tính từ",
+        "vietnameseMeaning": "Tinh tế, nhẹ nhàng, khó nhận ra ngay",
+        "englishGloss": "Not obvious; delicate and refined in meaning or detail",
+        "nuanceNote": "Chú ý phát âm: chữ 'b' là âm câm (/ˈsʌtl/)!",
+        "examples": [
+          {
+            "en": "Notice the subtle difference between 'sensible' and 'sensitive'.",
+            "vi": "Hãy chú ý sự khác biệt tinh tế giữa 'sensible' và 'sensitive'."
+          },
+          {
+            "en": "The tea had a subtle hint of jasmine blossom.",
+            "vi": "Chén trà thoang thoảng hương hoa nhài dịu nhẹ."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "a subtle difference",
+        "meaning": "Sự khác biệt tinh tế",
+        "example": "Good dictionaries explain subtle differences in tone."
+      },
+      {
+        "phrase": "a subtle hint",
+        "meaning": "Lời gợi ý khéo léo, bóng gió",
+        "example": "He dropped a subtle hint about the surprise trip."
+      }
+    ]
+  },
+  {
+    "word": "suit",
+    "ipaUk": "/suːt/",
+    "ipaUs": "/suːt/",
+    "cefr": "A2",
+    "topic": "Đời sống",
+    "illustrationKey": "art",
+    "wordFamily": [
+      "suitable (adj)",
+      "unsuitable (adj)",
+      "suitcase (n)"
+    ],
+    "synonyms": [
+      "fit",
+      "match",
+      "outfit",
+      "lawsuit"
+    ],
+    "senses": [
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Bộ vest (comple); vụ kiện; chất bài tây",
+        "englishGloss": "A matching jacket and trousers/skirt; a legal case; a set of playing cards",
+        "nuanceNote": "Nghĩa phổ biến nhất là bộ đồ vest",
+        "examples": [
+          {
+            "en": "He wore a tailored navy suit to the wedding.",
+            "vi": "Anh ấy mặc một bộ vest xanh đậm may đo đến đám cưới."
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Phù hợp với, hợp với (phong cách, lịch trình, nhu cầu)",
+        "englishGloss": "To look good on someone or be convenient for their needs",
+        "nuanceNote": "Khác với 'fit' (vừa kích cỡ), 'suit' nhấn mạnh sự hợp mắt/hợp hoàn cảnh",
+        "examples": [
+          {
+            "en": "Does Tuesday evening suit you for our next meeting?",
+            "vi": "Tối thứ Ba có tiện cho bạn để họp buổi tiếp theo không?"
+          },
+          {
+            "en": "Dark green really suits you.",
+            "vi": "Màu xanh lá đậm thực sự rất hợp với bạn."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "follow suit",
+        "meaning": "Làm theo gương người khác",
+        "example": "When one café banned plastic straws, others quickly followed suit."
+      },
+      {
+        "phrase": "suit yourself",
+        "meaning": "Tùy bạn thôi (thường hơi miễn cưỡng)",
+        "example": "Suit yourself, but I still think you should bring a raincoat."
+      }
+    ]
+  },
+  {
+    "word": "support",
+    "ipaUk": "/səˈpɔːt/",
+    "ipaUs": "/səˈpɔːrt/",
+    "cefr": "A2",
+    "topic": "Xã hội",
+    "illustrationKey": "structure",
+    "wordFamily": [
+      "supporter (n)",
+      "supportive (adj)",
+      "unsupportive (adj)"
+    ],
+    "synonyms": [
+      "assist",
+      "back",
+      "sustain",
+      "endorse"
+    ],
+    "senses": [
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Hỗ trợ, ủng hộ; chống đỡ; nuôi sống (gia đình)",
+        "englishGloss": "To help or encourage; to hold up weight; to provide financially for",
+        "nuanceNote": "Nghĩa rất rộng, dùng được cho cả tinh thần, vật lý và kỹ thuật",
+        "examples": [
+          {
+            "en": "This app supports both British and American pronunciation offline.",
+            "vi": "Ứng dụng này hỗ trợ cả phát âm Anh–Anh và Anh–Mỹ ngoại tuyến."
+          },
+          {
+            "en": "Her family supported her decision to open a private practice.",
+            "vi": "Gia đình ủng hộ quyết định mở phòng khám riêng của cô ấy."
+          }
+        ]
+      },
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Sự hỗ trợ, sự ủng hộ; trụ chống",
+        "englishGloss": "Help, encouragement, or physical structure holding something up",
+        "nuanceNote": "Đi với 'in support of' (để ủng hộ)",
+        "examples": [
+          {
+            "en": "Thank you for your constant support throughout the project.",
+            "vi": "Cảm ơn sự ủng hộ không ngừng của bạn trong suốt dự án."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "in support of",
+        "meaning": "Để ủng hộ cho",
+        "example": "Thousands joined the walk in support of clean rivers."
+      },
+      {
+        "phrase": "emotional support",
+        "meaning": "Sự nâng đỡ về mặt tinh thần",
+        "example": "Close friends provide invaluable emotional support."
+      },
+      {
+        "phrase": "technical support",
+        "meaning": "Hỗ trợ kỹ thuật",
+        "example": "Contact technical support if the device won't start."
+      }
+    ]
+  },
+  {
+    "word": "table",
+    "ipaUk": "/ˈteɪbl/",
+    "ipaUs": "/ˈteɪbl/",
+    "cefr": "A1",
+    "topic": "Đời sống",
+    "illustrationKey": "structure",
+    "wordFamily": [
+      "tabletop (n)",
+      "timetable (n)",
+      "tablet (n)"
+    ],
+    "synonyms": [
+      "desk",
+      "chart",
+      "schedule",
+      "postpone"
+    ],
+    "senses": [
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Cái bàn; bảng biểu dữ liệu",
+        "englishGloss": "A piece of furniture with a flat top; an arrangement of facts in rows and columns",
+        "nuanceNote": "Hai nghĩa đều rất quen thuộc",
+        "examples": [
+          {
+            "en": "The whole family gathered around the dining table for Tết.",
+            "vi": "Cả gia đình quây quần bên bàn ăn đón Tết."
+          },
+          {
+            "en": "Check the summary table at the end of the chapter.",
+            "vi": "Hãy xem bảng tóm tắt ở cuối chương."
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Đưa ra bàn thảo (Anh–Anh); tạm gác lại (Anh–Mỹ)",
+        "englishGloss": "To present formally for discussion (UK); to postpone discussion (US)",
+        "nuanceNote": "Lưu ý: nghĩa ở Anh và Mỹ ngược nhau!",
+        "examples": [
+          {
+            "en": "Let's table that proposal until next week's meeting (US).",
+            "vi": "Hãy tạm gác đề xuất đó đến cuộc họp tuần sau (Anh–Mỹ)."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "bring to the table",
+        "meaning": "Đóng góp giá trị, kỹ năng vào việc chung",
+        "example": "Each team member brings unique strengths to the table."
+      },
+      {
+        "phrase": "turn the tables",
+        "meaning": "Lật ngược tình thế",
+        "example": "A brilliant second half turned the tables completely."
+      },
+      {
+        "phrase": "under the table",
+        "meaning": "Ngầm, không công khai (trả tiền)",
+        "example": "All transactions are transparent—nothing under the table."
+      }
+    ]
+  },
+  {
+    "word": "taste",
+    "ipaUk": "/teɪst/",
+    "ipaUs": "/teɪst/",
+    "cefr": "A2",
+    "topic": "Đời sống",
+    "illustrationKey": "nature",
+    "wordFamily": [
+      "tasty (adj)",
+      "tasteful (adj)",
+      "tasteless (adj)",
+      "aftertaste (n)"
+    ],
+    "synonyms": [
+      "flavor",
+      "preference",
+      "sample",
+      "experience"
+    ],
+    "senses": [
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Vị, hương vị; gu thẩm mỹ, sở thích; trải nghiệm ngắn",
+        "englishGloss": "The flavor of food; personal preference in style; a brief experience",
+        "nuanceNote": "Rất hay dùng để nói về gu âm nhạc, ăn mặc, sách báo",
+        "examples": [
+          {
+            "en": "Hue cuisine is famous for its delicate balance of tastes.",
+            "vi": "Ẩm thực Huế nổi tiếng với sự cân bằng tinh tế của các hương vị."
+          },
+          {
+            "en": "She has wonderful taste in architecture and interior design.",
+            "vi": "Cô ấy có gu thẩm mỹ tuyệt vời về kiến trúc và thiết kế nội thất."
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Nếm thử; có vị như thế nào",
+        "englishGloss": "To test flavor by eating/drinking; to have a particular flavor",
+        "nuanceNote": "Động từ nối khi chỉ vị: 'tastes delicious'",
+        "examples": [
+          {
+            "en": "Taste the broth first before adding any more fish sauce.",
+            "vi": "Hãy nếm nước dùng trước khi cho thêm nước mắm."
+          },
+          {
+            "en": "This green tea tastes fresh and slightly sweet.",
+            "vi": "Trà xanh này có vị tươi mát và hơi ngọt hậu."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "acquired taste",
+        "meaning": "Món/thứ phải thử vài lần mới thấy ngon hoặc thích",
+        "example": "Black coffee without sugar is an acquired taste."
+      },
+      {
+        "phrase": "a taste of",
+        "meaning": "Một trải nghiệm ngắn về",
+        "example": "The trip gave us a taste of rural life."
+      },
+      {
+        "phrase": "in bad taste",
+        "meaning": "Kém duyên, thiếu tế nhị",
+        "example": "His joke about the accident was in bad taste."
+      }
+    ]
+  },
+  {
+    "word": "term",
+    "ipaUk": "/tɜːm/",
+    "ipaUs": "/tɜːrm/",
+    "cefr": "B1",
+    "topic": "Học thuật",
+    "illustrationKey": "book",
+    "wordFamily": [
+      "terminal (n/adj)",
+      "terminate (v)",
+      "terminology (n)"
+    ],
+    "synonyms": [
+      "expression",
+      "period",
+      "semester",
+      "condition"
+    ],
+    "senses": [
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Thuật ngữ; học kỳ; nhiệm kỳ; điều khoản (số nhiều: terms)",
+        "englishGloss": "A specialized word; a school period; a fixed length of office; conditions of an agreement",
+        "nuanceNote": "Bốn nghĩa cực kỳ quan trọng trong học thuật và công việc",
+        "examples": [
+          {
+            "en": "Explain medical terms in simple language patients can understand.",
+            "vi": "Hãy giải thích các thuật ngữ y khoa bằng ngôn ngữ đơn giản để bệnh nhân hiểu được."
+          },
+          {
+            "en": "Spaced repetition builds strong long-term memory.",
+            "vi": "Lặp lại ngắt quãng xây dựng trí nhớ dài hạn vững chắc."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "in terms of",
+        "meaning": "Xét về mặt, về khía cạnh",
+        "example": "In terms of speed, offline search is unbeatable."
+      },
+      {
+        "phrase": "come to terms with",
+        "meaning": "Chấp nhận (một sự thật khó khăn)",
+        "example": "It took months to come to terms with the sudden change."
+      },
+      {
+        "phrase": "on good terms",
+        "meaning": "Có mối quan hệ tốt đẹp",
+        "example": "She remains on good terms with her former colleagues."
+      },
+      {
+        "phrase": "long-term / short-term",
+        "meaning": "Dài hạn / ngắn hạn",
+        "example": "Our goal is long-term retention, not cramming."
+      }
+    ]
+  },
+  {
+    "word": "thrive",
+    "ipaUk": "/θraɪv/",
+    "ipaUs": "/θraɪv/",
+    "cefr": "B2",
+    "topic": "Tự nhiên",
+    "illustrationKey": "growth",
+    "wordFamily": [
+      "thriving (adj)"
+    ],
+    "synonyms": [
+      "flourish",
+      "prosper",
+      "bloom",
+      "succeed"
+    ],
+    "senses": [
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Phát triển mạnh mẽ, thịnh vượng, sinh trưởng tốt",
+        "englishGloss": "To grow vigorously, prosper, or do exceptionally well",
+        "nuanceNote": "Dùng được cho cây cối, con người, doanh nghiệp và kỹ năng",
+        "examples": [
+          {
+            "en": "Tropical orchids thrive in warm, humid air.",
+            "vi": "Hoa lan nhiệt đới sinh trưởng mạnh trong không khí ấm và ẩm."
+          },
+          {
+            "en": "She thrives in collaborative environments where ideas flow freely.",
+            "vi": "Cô ấy phát huy rất tốt trong môi trường hợp tác cởi mở."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "thrive on",
+        "meaning": "Phát huy mạnh mẽ nhờ vào (thử thách, áp lực)",
+        "example": "Some learners thrive on friendly daily streaks."
+      },
+      {
+        "phrase": "a thriving community",
+        "meaning": "Một cộng đồng phát triển sôi động",
+        "example": "The coastal town grew into a thriving community."
+      }
+    ]
+  },
+  {
+    "word": "tip",
+    "ipaUk": "/tɪp/",
+    "ipaUs": "/tɪp/",
+    "cefr": "A2",
+    "topic": "Đời sống",
+    "illustrationKey": "light",
+    "wordFamily": [
+      "tiptoe (v)"
+    ],
+    "synonyms": [
+      "advice",
+      "hint",
+      "point",
+      "gratuity",
+      "tilt"
+    ],
+    "senses": [
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Mẹo vặt, lời khuyên hữu ích; đầu mút nhọn; tiền boa",
+        "englishGloss": "A helpful piece of advice; the pointed end of something; extra money for service",
+        "nuanceNote": "Ba nghĩa thông dụng trong giao tiếp hằng ngày",
+        "examples": [
+          {
+            "en": "Here is a quick tip: always read example sentences out loud.",
+            "vi": "Đây là một mẹo nhỏ: hãy luôn đọc to các câu ví dụ."
+          },
+          {
+            "en": "The answer is right on the tip of my tongue!",
+            "vi": "Câu trả lời ngay ở đầu lưỡi tôi rồi!"
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Làm nghiêng, làm đổ; cho tiền boa",
+        "englishGloss": "To tilt or overturn; to give a gratuity",
+        "nuanceNote": "Chú ý cụm 'tip over' (bị lật đổ)",
+        "examples": [
+          {
+            "en": "Be careful not to tip the vase over.",
+            "vi": "Cẩn thận kẻo làm đổ bình hoa."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "the tip of the iceberg",
+        "meaning": "Phần nổi của tảng băng chìm",
+        "example": "These examples are just the tip of the iceberg."
+      },
+      {
+        "phrase": "on the tip of one's tongue",
+        "meaning": "Ngay đầu lưỡi (nhớ mang máng sắp nói ra)",
+        "example": "Her name is on the tip of my tongue!"
+      },
+      {
+        "phrase": "tip off",
+        "meaning": "Báo tin mật, mách nước",
+        "example": "A friend tipped me off about the book sale."
+      }
+    ]
+  },
+  {
+    "word": "touch",
+    "ipaUk": "/tʌtʃ/",
+    "ipaUs": "/tʌtʃ/",
+    "cefr": "A2",
+    "topic": "Cảm xúc",
+    "illustrationKey": "heart",
+    "wordFamily": [
+      "touching (adj)",
+      "touched (adj)",
+      "touchy (adj)",
+      "untouched (adj)"
+    ],
+    "synonyms": [
+      "feel",
+      "contact",
+      "move",
+      "hint"
+    ],
+    "senses": [
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Chạm vào, sờ vào; làm cảm động",
+        "englishGloss": "To put your hand on something; to make someone feel deeply moved",
+        "nuanceNote": "Có nghĩa đen (xúc giác) và nghĩa bóng (cảm xúc)",
+        "examples": [
+          {
+            "en": "Please don't touch the wet paint on the railing.",
+            "vi": "Xin đừng chạm vào lớp sơn còn ướt trên lan can."
+          },
+          {
+            "en": "His thoughtful handwritten card really touched everyone.",
+            "vi": "Tấm thiệp viết tay chu đáo của anh ấy thực sự làm mọi người cảm động."
+          }
+        ]
+      },
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Sự tiếp xúc, liên lạc; chút ít (gia vị, phong cách); xúc giác",
+        "englishGloss": "Physical contact; communication; a small amount or finishing detail",
+        "nuanceNote": "Ví dụ: a touch of salt (một chút muối), finishing touches (nét hoàn thiện cuối)",
+        "examples": [
+          {
+            "en": "Add a touch of lemon juice to brighten the flavor.",
+            "vi": "Thêm một chút nước cốt chanh để hương vị thanh hơn."
+          },
+          {
+            "en": "Let's stay in touch even after we move to different cities.",
+            "vi": "Hãy giữ liên lạc ngay cả khi chúng ta chuyển đến các thành phố khác nhau."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "keep / stay in touch",
+        "meaning": "Giữ liên lạc",
+        "example": "We still keep in touch via Zalo every week."
+      },
+      {
+        "phrase": "lose touch with",
+        "meaning": "Mất liên lạc với",
+        "example": "I lost touch with several high school classmates."
+      },
+      {
+        "phrase": "touch on",
+        "meaning": "Đề cập sơ qua đến một chủ đề",
+        "example": "The lecture briefly touched on memory techniques."
+      },
+      {
+        "phrase": "finishing touches",
+        "meaning": "Những nét hoàn thiện cuối cùng",
+        "example": "We are adding the finishing touches to the design."
+      }
+    ]
+  },
+  {
+    "word": "track",
+    "ipaUk": "/træk/",
+    "ipaUs": "/træk/",
+    "cefr": "B1",
+    "topic": "Di chuyển",
+    "illustrationKey": "compass",
+    "wordFamily": [
+      "tracker (n)",
+      "tracking (n)",
+      "soundtrack (n)",
+      "sidetrack (v)"
+    ],
+    "synonyms": [
+      "path",
+      "trail",
+      "monitor",
+      "song"
+    ],
+    "senses": [
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Đường mòn, đường ray, đường chạy; dấu vết; bản nhạc (trong album)",
+        "englishGloss": "A path, railway line, or running lane; marks left behind; a recorded song",
+        "nuanceNote": "Rất phổ biến cả trong thể thao, giao thông và âm nhạc",
+        "examples": [
+          {
+            "en": "The train pulled smoothly onto track three.",
+            "vi": "Đoàn tàu tiến vào đường ray số ba một cách êm ái."
+          },
+          {
+            "en": "Track four is my favorite song on the whole album.",
+            "vi": "Bản số bốn là bài hát yêu thích nhất của tôi trong cả album."
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Theo dõi, giám sát (tiến độ, vị trí, thói quen)",
+        "englishGloss": "To follow the progress or movement of something over time",
+        "nuanceNote": "Dùng nhiều trong ứng dụng học tập và sức khỏe",
+        "examples": [
+          {
+            "en": "The app tracks which words you forget most often.",
+            "vi": "Ứng dụng theo dõi những từ bạn hay quên nhất."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "on track",
+        "meaning": "Đúng tiến độ, đi đúng hướng",
+        "example": "You're right on track to master 300 words this month."
+      },
+      {
+        "phrase": "lose track of time",
+        "meaning": "Quên cả thời gian",
+        "example": "I got so absorbed in the book that I lost track of time."
+      },
+      {
+        "phrase": "keep track of",
+        "meaning": "Theo dõi sát sao",
+        "example": "Use a checklist to keep track of daily goals."
+      },
+      {
+        "phrase": "off the beaten track",
+        "meaning": "Nơi ít người biết đến, hoang sơ",
+        "example": "We love exploring quiet cafes off the beaten track."
+      }
+    ]
+  },
+  {
+    "word": "treat",
+    "ipaUk": "/triːt/",
+    "ipaUs": "/triːt/",
+    "cefr": "A2",
+    "topic": "Con người",
+    "illustrationKey": "heart",
+    "wordFamily": [
+      "treatment (n)",
+      "treatable (adj)",
+      "mistreat (v)"
+    ],
+    "synonyms": [
+      "handle",
+      "cure",
+      "delight",
+      "pay for"
+    ],
+    "senses": [
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Đối xử; điều trị (bệnh); đãi (ăn uống)",
+        "englishGloss": "To behave toward someone; to give medical care; to pay for someone's pleasure",
+        "nuanceNote": "Ba nghĩa quan trọng nhất cần nắm vững",
+        "examples": [
+          {
+            "en": "Treat every mistake as useful feedback, not a failure.",
+            "vi": "Hãy xem mỗi lỗi sai là phản hồi hữu ích, không phải thất bại."
+          },
+          {
+            "en": "Early diagnosis makes many conditions much easier to treat.",
+            "vi": "Chẩn đoán sớm giúp nhiều tình trạng bệnh dễ điều trị hơn nhiều."
+          },
+          {
+            "en": "Let me treat you to coffee today—you helped me a lot.",
+            "vi": "Để hôm nay tôi đãi bạn cà phê nhé—bạn đã giúp tôi rất nhiều."
+          }
+        ]
+      },
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Món quà/niềm vui nho nhỏ; buổi đãi",
+        "englishGloss": "Something special and enjoyable; an occasion where someone else pays",
+        "nuanceNote": "Cụm 'It's my treat!' (Để tôi mời!)",
+        "examples": [
+          {
+            "en": "Put your wallet away—dinner is my treat tonight.",
+            "vi": "Cất ví đi—bữa tối nay để tôi mời."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "treat someone to",
+        "meaning": "Mời/đãi ai đó thứ gì",
+        "example": "She treated herself to a peaceful weekend getaway."
+      },
+      {
+        "phrase": "work a treat",
+        "meaning": "Hoạt động cực kỳ hiệu quả (Anh–Anh)",
+        "example": "Listening to example sentences worked a treat."
+      },
+      {
+        "phrase": "my treat",
+        "meaning": "Để tôi mời / trả tiền",
+        "example": "Coffee is my treat this morning."
+      }
+    ]
+  },
+  {
+    "word": "turn",
+    "ipaUk": "/tɜːn/",
+    "ipaUs": "/tɜːrn/",
+    "cefr": "A1",
+    "topic": "Hành động",
+    "illustrationKey": "motion",
+    "wordFamily": [
+      "turning (n)",
+      "return (v/n)",
+      "overturn (v)",
+      "turnout (n)"
+    ],
+    "synonyms": [
+      "rotate",
+      "become",
+      "change",
+      "opportunity"
+    ],
+    "senses": [
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Xoay, quay, rẽ; trở nên, biến thành",
+        "englishGloss": "To change direction or position; to change into a different state",
+        "nuanceNote": "Đi với tính từ chỉ sự biến đổi: turn red, turn cold",
+        "examples": [
+          {
+            "en": "Leaves turn golden yellow as autumn arrives.",
+            "vi": "Lá cây chuyển sang màu vàng óng khi mùa thu về."
+          },
+          {
+            "en": "Turn the page to read the dialogue.",
+            "vi": "Lật sang trang tiếp theo để đọc đoạn hội thoại."
+          }
+        ]
+      },
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Lượt (của ai đó); khúc cua; sự chuyển biến",
+        "englishGloss": "A chance to do something in sequence; a bend in a road; a change in direction",
+        "nuanceNote": "Ví dụ: It's your turn (Đến lượt bạn rồi)",
+        "examples": [
+          {
+            "en": "We took turns reading the paragraphs aloud.",
+            "vi": "Chúng tôi thay phiên nhau đọc to từng đoạn văn."
+          },
+          {
+            "en": "Events took an unexpected turn after the announcement.",
+            "vi": "Mọi việc rẽ sang một hướng bất ngờ sau thông báo."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "turn out",
+        "meaning": "Hóa ra, kết quả là",
+        "example": "The exam turned out to be easier than we thought."
+      },
+      {
+        "phrase": "turn down",
+        "meaning": "Từ chối; vặn nhỏ (âm lượng)",
+        "example": "He turned down the job offer to stay near family."
+      },
+      {
+        "phrase": "turn up",
+        "meaning": "Xuất hiện; vặn lớn (âm lượng)",
+        "example": "Lost keys always turn up in the last place you check."
+      },
+      {
+        "phrase": "in turn",
+        "meaning": "Lần lượt; đổi lại",
+        "example": "Better sleep improves focus, which in turn boosts memory."
+      }
+    ]
+  },
+  {
+    "word": "value",
+    "ipaUk": "/ˈvæljuː/",
+    "ipaUs": "/ˈvæljuː/",
+    "cefr": "B1",
+    "topic": "Tài chính",
+    "illustrationKey": "finance",
+    "wordFamily": [
+      "valuable (adj)",
+      "invaluable (adj)",
+      "evaluate (v)",
+      "undervalue (v)"
+    ],
+    "synonyms": [
+      "worth",
+      "importance",
+      "appreciate",
+      "principle"
+    ],
+    "senses": [
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Giá trị (vật chất, tinh thần); hệ giá trị (số nhiều: values)",
+        "englishGloss": "Monetary worth; usefulness or importance; personal moral principles",
+        "nuanceNote": "Lưu ý: 'invaluable' nghĩa là 'vô giá' (rất quý), KHÔNG phải 'vô dụng'",
+        "examples": [
+          {
+            "en": "This pocket dictionary offers great value for everyday learners.",
+            "vi": "Cuốn từ điển bỏ túi này mang lại giá trị lớn cho người học hằng ngày."
+          },
+          {
+            "en": "Honesty and kindness are core family values.",
+            "vi": "Trung thực và tử tế là những giá trị cốt lõi của gia đình."
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Trân trọng, coi trọng; định giá",
+        "englishGloss": "To consider someone or something important; to estimate financial worth",
+        "nuanceNote": "Dùng rất tinh tế trong giao tiếp chuyên nghiệp",
+        "examples": [
+          {
+            "en": "I truly value your honest feedback.",
+            "vi": "Tôi thực sự trân trọng những góp ý thẳng thắn của bạn."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "good value for money",
+        "meaning": "Đáng đồng tiền bát gạo",
+        "example": "The neighborhood restaurant is great value for money."
+      },
+      {
+        "phrase": "take at face value",
+        "meaning": "Tin nguyên văn bề ngoài mà không kiểm chứng",
+        "example": "Don't take every online headline at face value."
+      },
+      {
+        "phrase": "core values",
+        "meaning": "Giá trị cốt lõi",
+        "example": "Our clinic is built on clear core values."
+      }
+    ]
+  },
+  {
+    "word": "view",
+    "ipaUk": "/vjuː/",
+    "ipaUs": "/vjuː/",
+    "cefr": "A2",
+    "topic": "Giao tiếp",
+    "illustrationKey": "nature",
+    "wordFamily": [
+      "viewer (n)",
+      "review (v/n)",
+      "overview (n)",
+      "preview (n/v)"
+    ],
+    "synonyms": [
+      "scenery",
+      "opinion",
+      "perspective",
+      "regard"
+    ],
+    "senses": [
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Quang cảnh, tầm nhìn; quan điểm, ý kiến",
+        "englishGloss": "What you can see from a particular place; a personal opinion",
+        "nuanceNote": "Cả hai nghĩa đều xuất hiện rất thường xuyên",
+        "examples": [
+          {
+            "en": "Our hotel balcony had a sweeping view of the river.",
+            "vi": "Ban công khách sạn của chúng tôi có tầm nhìn rộng mở ra dòng sông."
+          },
+          {
+            "en": "In my view, spaced repetition is the smartest way to study.",
+            "vi": "Theo quan điểm của tôi, lặp lại ngắt quãng là cách học thông minh nhất."
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Xem xét, nhìn nhận theo cách nào đó",
+        "englishGloss": "To think about or regard something in a particular way",
+        "nuanceNote": "Thường dùng: 'view A as B'",
+        "examples": [
+          {
+            "en": "She views every challenge as a chance to grow.",
+            "vi": "Cô ấy nhìn nhận mọi thử thách như một cơ hội để trưởng thành."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "in view of",
+        "meaning": "Xét thấy, bởi vì",
+        "example": "In view of the storm, the ferry was rescheduled."
+      },
+      {
+        "phrase": "point of view",
+        "meaning": "Góc nhìn, quan điểm",
+        "example": "Listen carefully to understand her point of view."
+      },
+      {
+        "phrase": "with a view to",
+        "meaning": "Với mục đích là",
+        "example": "He reads English news daily with a view to improving fluency."
+      }
+    ]
+  },
+  {
+    "word": "vivid",
+    "ipaUk": "/ˈvɪvɪd/",
+    "ipaUs": "/ˈvɪvɪd/",
+    "cefr": "B2",
+    "topic": "Cảm xúc",
+    "illustrationKey": "art",
+    "wordFamily": [
+      "vividly (adv)",
+      "vividness (n)"
+    ],
+    "synonyms": [
+      "vibrant",
+      "clear",
+      "lifelike",
+      "bright"
+    ],
+    "senses": [
+      {
+        "pos": "Tính từ",
+        "vietnameseMeaning": "Sống động, rõ nét (ký ức, hình ảnh, màu sắc)",
+        "englishGloss": "Producing strong, clear mental images; bright and intense in color",
+        "nuanceNote": "Rất hay đi với 'memory', 'imagination', 'description'",
+        "examples": [
+          {
+            "en": "I still have vivid memories of my first trip to Da Nang.",
+            "vi": "Tôi vẫn còn những ký ức sống động về chuyến đi Đà Nẵng đầu tiên."
+          },
+          {
+            "en": "Vivid mental imagery makes abstract vocabulary much easier to recall.",
+            "vi": "Hình ảnh tinh thần sống động giúp từ vựng trừu tượng dễ nhớ lại hơn nhiều."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "vivid memory",
+        "meaning": "Ký ức sống động, rõ mồn một",
+        "example": "She recalled the conversation in vivid detail."
+      },
+      {
+        "phrase": "vivid imagination",
+        "meaning": "Trí tưởng tượng phong phú, sống động",
+        "example": "Children with a vivid imagination love storytelling."
+      }
+    ]
+  },
+  {
+    "word": "watch",
+    "ipaUk": "/wɒtʃ/",
+    "ipaUs": "/wɑːtʃ/",
+    "cefr": "A1",
+    "topic": "Thời gian",
+    "illustrationKey": "time",
+    "wordFamily": [
+      "watchful (adj)",
+      "watchdog (n)",
+      "wristwatch (n)"
+    ],
+    "synonyms": [
+      "observe",
+      "guard",
+      "timepiece",
+      "monitor"
+    ],
+    "senses": [
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Xem, quan sát; trông chừng, cẩn thận",
+        "englishGloss": "To look at something attentively over time; to be careful about",
+        "nuanceNote": "Dùng cho vật chuyển động (TV, trận đấu) hoặc lời cảnh báo",
+        "examples": [
+          {
+            "en": "We watched the sunrise over the beach in silence.",
+            "vi": "Chúng tôi lặng lẽ ngắm bình minh trên bãi biển."
+          },
+          {
+            "en": "Watch your step—the floor was just mopped.",
+            "vi": "Cẩn thận bước chân—sàn nhà vừa mới lau xong."
+          }
+        ]
+      },
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Đồng hồ đeo tay; ca trực gác",
+        "englishGloss": "A small timepiece worn on the wrist; a period of guarding",
+        "nuanceNote": "Khác với 'clock' (đồng hồ treo tường/để bàn)",
+        "examples": [
+          {
+            "en": "He glanced at his watch and realized the train was due.",
+            "vi": "Anh ấy liếc nhìn đồng hồ đeo tay và nhận ra tàu sắp tới."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "watch out",
+        "meaning": "Coi chừng, cẩn thận!",
+        "example": "Watch out for false friends when translating idioms."
+      },
+      {
+        "phrase": "keep a close watch on",
+        "meaning": "Theo dõi sát sao",
+        "example": "Doctors kept a close watch on the patient's recovery."
+      },
+      {
+        "phrase": "under someone's watch",
+        "meaning": "Dưới sự quản lý của ai",
+        "example": "Quality improved noticeably under her watch."
+      }
+    ]
+  },
+  {
+    "word": "wave",
+    "ipaUk": "/weɪv/",
+    "ipaUs": "/weɪv/",
+    "cefr": "A2",
+    "topic": "Tự nhiên",
+    "illustrationKey": "nature",
+    "wordFamily": [
+      "wavy (adj)",
+      "wavelength (n)",
+      "heatwave (n)"
+    ],
+    "synonyms": [
+      "ripple",
+      "surge",
+      "gesture",
+      "signal"
+    ],
+    "senses": [
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Con sóng (biển); làn sóng (cảm xúc, xu hướng); sóng âm/vô tuyến",
+        "englishGloss": "A raised line of water moving across the sea; a sudden surge; a form of energy",
+        "nuanceNote": "Dùng rất linh hoạt trong cả nghĩa đen và nghĩa bóng",
+        "examples": [
+          {
+            "en": "Gentle waves lapped against the sandy shore.",
+            "vi": "Những con sóng nhẹ vỗ vào bờ cát."
+          },
+          {
+            "en": "A wave of relief washed over him after the exam.",
+            "vi": "Một làn sóng nhẹ nhõm tràn ngập trong anh sau kỳ thi."
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Vẫy tay (chào); phấp phới trong gió",
+        "englishGloss": "To move your hand in greeting; to sway back and forth in the wind",
+        "nuanceNote": "Đi với 'at' hoặc 'to': wave goodbye",
+        "examples": [
+          {
+            "en": "She waved goodbye from the train window.",
+            "vi": "Cô ấy vẫy tay tạm biệt từ cửa sổ toa tàu."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "make waves",
+        "meaning": "Gây sóng gió, tạo ra xáo trộn lớn",
+        "example": "The bold new design made waves in the industry."
+      },
+      {
+        "phrase": "on the same wavelength",
+        "meaning": "Cùng tần số, rất ăn ý với nhau",
+        "example": "We clicked immediately because we're on the same wavelength."
+      },
+      {
+        "phrase": "ride the wave",
+        "meaning": "Tận dụng đà thuận lợi",
+        "example": "The café rode the wave of specialty coffee popularity."
+      }
+    ]
+  },
+  {
+    "word": "well",
+    "ipaUk": "/wel/",
+    "ipaUs": "/wel/",
+    "cefr": "A1",
+    "topic": "Đời sống",
+    "illustrationKey": "nature",
+    "wordFamily": [
+      "wellness (n)",
+      "well-being (n)",
+      "unwell (adj)",
+      "farewell (n)"
+    ],
+    "synonyms": [
+      "thoroughly",
+      "healthy",
+      "spring",
+      "properly"
+    ],
+    "senses": [
+      {
+        "pos": "Trạng từ",
+        "vietnameseMeaning": "Tốt, giỏi, kỹ lưỡng",
+        "englishGloss": "In a good, skillful, or thorough manner",
+        "nuanceNote": "Là trạng từ của 'good'",
+        "examples": [
+          {
+            "en": "She speaks English clearly and writes very well.",
+            "vi": "Cô ấy nói tiếng Anh rõ ràng và viết rất tốt."
+          },
+          {
+            "en": "Shake the bottle well before opening.",
+            "vi": "Lắc kỹ chai trước khi mở."
+          }
+        ]
+      },
+      {
+        "pos": "Tính từ",
+        "vietnameseMeaning": "Khỏe mạnh, ổn thỏa",
+        "englishGloss": "In good health; not ill",
+        "nuanceNote": "Dùng riêng cho sức khỏe: 'get well soon'",
+        "examples": [
+          {
+            "en": "I hope you feel well again very soon.",
+            "vi": "Tôi hy vọng bạn sớm khỏe lại."
+          }
+        ]
+      },
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Cái giếng (nước, dầu)",
+        "englishGloss": "A deep hole dug in the ground to obtain water or oil",
+        "nuanceNote": "Nghĩa danh từ hoàn toàn độc lập",
+        "examples": [
+          {
+            "en": "The courtyard still has an old stone well.",
+            "vi": "Khoảng sân vẫn còn một chiếc giếng đá cổ."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "as well as",
+        "meaning": "Cũng như là",
+        "example": "The dictionary shows collocations as well as examples."
+      },
+      {
+        "phrase": "might as well",
+        "meaning": "Thôi thì cứ làm luôn cho rồi",
+        "example": "Since it's raining, we might as well stay in and read."
+      },
+      {
+        "phrase": "well worth",
+        "meaning": "Rất đáng để",
+        "example": "That historical novel is well worth reading."
+      }
+    ]
+  },
+  {
+    "word": "will",
+    "ipaUk": "/wɪl/",
+    "ipaUs": "/wɪl/",
+    "cefr": "A1",
+    "topic": "Cảm xúc",
+    "illustrationKey": "mind",
+    "wordFamily": [
+      "willing (adj)",
+      "willingness (n)",
+      "willpower (n)",
+      "unwilling (adj)"
+    ],
+    "synonyms": [
+      "determination",
+      "testament",
+      "desire",
+      "shall"
+    ],
+    "senses": [
+      {
+        "pos": "Động từ khuyết thiếu",
+        "vietnameseMeaning": "Sẽ (thì tương lai); sẵn lòng (lời đề nghị)",
+        "englishGloss": "Used to express future actions, promises, or willingness",
+        "nuanceNote": "Động từ khuyết thiếu nền tảng của tiếng Anh",
+        "examples": [
+          {
+            "en": "Consistent small habits will transform your English over time.",
+            "vi": "Những thói quen nhỏ đều đặn sẽ thay đổi tiếng Anh của bạn theo thời gian."
+          },
+          {
+            "en": "Will you help me pronounce this phrase?",
+            "vi": "Bạn giúp tôi phát âm cụm từ này nhé?"
+          }
+        ]
+      },
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Ý chí, nghị lực; bản di chúc",
+        "englishGloss": "Strong determination; a legal document stating who receives property after death",
+        "nuanceNote": "Hai nghĩa danh từ cực kỳ quan trọng",
+        "examples": [
+          {
+            "en": "Where there's a will, there's a way.",
+            "vi": "Có chí thì nên."
+          },
+          {
+            "en": "She left her library of books to the local school in her will.",
+            "vi": "Bà để lại tủ sách của mình cho trường học địa phương trong di chúc."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "at will",
+        "meaning": "Tùy ý, bất cứ lúc nào muốn",
+        "example": "You can switch between UK and US voices at will."
+      },
+      {
+        "phrase": "against one's will",
+        "meaning": "Trái với ý muốn của ai",
+        "example": "Nobody should be forced to act against their will."
+      },
+      {
+        "phrase": "goodwill",
+        "meaning": "Thiện chí",
+        "example": "Small acts of kindness build lasting goodwill."
+      }
+    ]
+  },
+  {
+    "word": "wind",
+    "ipaUk": "/wɪnd/ (n) · /waɪnd/ (v)",
+    "ipaUs": "/wɪnd/ (n) · /waɪnd/ (v)",
+    "cefr": "A2",
+    "topic": "Tự nhiên",
+    "illustrationKey": "nature",
+    "wordFamily": [
+      "windy (adj)",
+      "windmill (n)",
+      "unwind (v)",
+      "rewind (v)"
+    ],
+    "synonyms": [
+      "breeze",
+      "gale",
+      "twist",
+      "coil"
+    ],
+    "senses": [
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Gió, luồng gió",
+        "englishGloss": "Natural movement of air outside",
+        "nuanceNote": "Phát âm /wɪnd/",
+        "examples": [
+          {
+            "en": "A cool evening wind blew in from the river.",
+            "vi": "Một làn gió chiều mát rượi thổi vào từ phía sông."
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Quấn, cuộn tròn; uốn lượn (con đường); lên dây cót",
+        "englishGloss": "To wrap around; to follow a curving path; to turn a mechanism",
+        "nuanceNote": "Phát âm khác hẳn: /waɪnd/, quá khứ: wound (/waʊnd/)",
+        "examples": [
+          {
+            "en": "The mountain road winds gently through pine forests.",
+            "vi": "Con đường núi uốn lượn nhẹ nhàng qua những rừng thông."
+          },
+          {
+            "en": "He wound his grandfather's mechanical watch every night.",
+            "vi": "Anh ấy lên dây cót cho chiếc đồng hồ cơ của ông mỗi tối."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "wind down",
+        "meaning": "Thư giãn sau một ngày bận rộn; thu hẹp dần",
+        "example": "I read for twenty minutes each night to wind down."
+      },
+      {
+        "phrase": "wind up",
+        "meaning": "Rốt cuộc rơi vào tình huống nào đó; kết thúc",
+        "example": "We took a wrong turn and wound up at a lovely beach."
+      },
+      {
+        "phrase": "get wind of",
+        "meaning": "Nghe phong thanh, biết tin đồn về",
+        "example": "Reporters soon got wind of the secret merger."
+      }
+    ]
+  },
+  {
+    "word": "work",
+    "ipaUk": "/wɜːk/",
+    "ipaUs": "/wɜːrk/",
+    "cefr": "A1",
+    "topic": "Công việc",
+    "illustrationKey": "growth",
+    "wordFamily": [
+      "worker (n)",
+      "workplace (n)",
+      "network (n/v)",
+      "framework (n)"
+    ],
+    "synonyms": [
+      "labor",
+      "function",
+      "succeed",
+      "creation"
+    ],
+    "senses": [
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Làm việc; hoạt động hiệu quả (máy móc, phương pháp)",
+        "englishGloss": "To perform a job; to function properly or produce the desired result",
+        "nuanceNote": "Câu khen ngắn gọn rất hay dùng: 'It works!'",
+        "examples": [
+          {
+            "en": "This spaced-repetition method really works for busy adults.",
+            "vi": "Phương pháp lặp lại ngắt quãng này thực sự hiệu quả cho người bận rộn."
+          },
+          {
+            "en": "Does the offline audio work without Wi-Fi?",
+            "vi": "Âm thanh ngoại tuyến có hoạt động khi không có Wi-Fi không?"
+          }
+        ]
+      },
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Công việc (không đếm được); tác phẩm nghệ thuật/văn học (đếm được)",
+        "englishGloss": "Job or effort (uncountable); a book, painting, or musical piece (countable)",
+        "nuanceNote": "Không nói 'a work' cho công việc (dùng 'a job'), chỉ dùng 'a work of art'",
+        "examples": [
+          {
+            "en": "She admired the complete works of classical composers.",
+            "vi": "Cô ấy ngưỡng mộ toàn bộ tác phẩm của các nhà soạn nhạc cổ điển."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "work out",
+        "meaning": "Tập thể dục; tìm ra giải pháp; diễn ra tốt đẹp",
+        "example": "Don't worry—everything will work out in the end."
+      },
+      {
+        "phrase": "out of work",
+        "meaning": "Thất nghiệp",
+        "example": "He was out of work for three months before finding a great role."
+      },
+      {
+        "phrase": "a work of art",
+        "meaning": "Một tác phẩm nghệ thuật",
+        "example": "The hand-carved wooden door is a true work of art."
+      }
+    ]
+  },
+  {
+    "word": "yield",
+    "ipaUk": "/jiːld/",
+    "ipaUs": "/jiːld/",
+    "cefr": "B2",
+    "topic": "Học thuật",
+    "illustrationKey": "growth",
+    "wordFamily": [
+      "yielding (adj)",
+      "unyielding (adj)"
+    ],
+    "synonyms": [
+      "produce",
+      "generate",
+      "surrender",
+      "give way"
+    ],
+    "senses": [
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Mang lại, tạo ra (kết quả, năng suất, lợi nhuận)",
+        "englishGloss": "To produce or provide a natural, financial, or research result",
+        "nuanceNote": "Rất hay dùng trong học thuật, kinh tế và nông nghiệp",
+        "examples": [
+          {
+            "en": "Active recall yields far better retention than passive rereading.",
+            "vi": "Gợi nhớ chủ động mang lại khả năng lưu giữ tốt hơn hẳn việc đọc lại thụ động."
+          },
+          {
+            "en": "The orchard yielded a bumper crop of oranges this season.",
+            "vi": "Vườn cây cho vụ cam bội thu trong mùa này."
+          }
+        ]
+      },
+      {
+        "pos": "Động từ",
+        "vietnameseMeaning": "Nhường đường (giao thông); nhượng bộ, khuất phục",
+        "englishGloss": "To give way to other vehicles; to give in under pressure",
+        "nuanceNote": "Biển báo giao thông 'YIELD' ở Mỹ nghĩa là 'Nhường đường'",
+        "examples": [
+          {
+            "en": "Drivers must yield to pedestrians at the crosswalk.",
+            "vi": "Tài xế phải nhường đường cho người đi bộ tại vạch qua đường."
+          }
+        ]
+      },
+      {
+        "pos": "Danh từ",
+        "vietnameseMeaning": "Sản lượng, năng suất; lợi suất (đầu tư)",
+        "englishGloss": "The total amount produced or financial return earned",
+        "nuanceNote": "Dùng nhiều trong nông nghiệp và tài chính",
+        "examples": [
+          {
+            "en": "Improved irrigation doubled the annual rice yield.",
+            "vi": "Hệ thống tưới tiêu cải tiến đã tăng gấp đôi sản lượng lúa hằng năm."
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "yield results",
+        "meaning": "Mang lại kết quả",
+        "example": "Daily practice soon yields noticeable results."
+      },
+      {
+        "phrase": "yield to pressure",
+        "meaning": "Nhượng bộ trước áp lực",
+        "example": "She refused to yield to pressure and stood by her data."
+      },
+      {
+        "phrase": "high-yield",
+        "meaning": "Năng suất cao / lợi suất cao",
+        "example": "Focus on high-yield vocabulary you actually use."
+      }
+    ]
+  }
+]
